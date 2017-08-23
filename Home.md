@@ -3,8 +3,8 @@
 的技术相关资料，做前期技术预研：
 
 I thought hard so long whether or not to continue to develop “DIXINGYINLI”. finally I come round one thing,
-The core of the game is “create with no artist”,So We just make the technology upgrade. I had found some video or 
-document from GDC or ShaderToy or github. In the early state we will With the technological advance research:
+The core of the game is “create with no artist”,So We just make the technology upgrade. I had found some videos or 
+documents from GDC or ShaderToy or github. In the early state we will With the technological advance research:
 
 [Continuous World Generation in No Man's Sky](https://www.youtube.com/watch?v=sCRzxEEcO2Y)
 
