@@ -18,4 +18,6 @@ documents from GDC or ShaderToy or github. In the early state we will with the t
 
 [uRaymarching](https://github.com/hecomi/uRaymarching)
 
+[Understanding Colors](https://www.blenderguru.com/tutorials/understanding-colors)
+
 
