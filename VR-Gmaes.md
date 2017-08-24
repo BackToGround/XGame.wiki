@@ -1,1 +1,1 @@
-[XING: The Land Beyond](http://store.steampowered.com/app/299400/XING_The_Land_Beyond/)
+[XING: The Land Beyond](https://xingthegame.blogspot.jp/)
