@@ -1,23 +1,11 @@
 I thought hard so long whether or not to continue to develop “DIXINYINLI”. finally I come round one thing,
 The core of the game is “create with no artist”,So We just make the technology upgrade. I had found some videos or 
-documents from GDC or ShaderToy or github. In the early state we will with the technological advance research:
+documents from GDC or ShaderToy or github. In the early state we will with the technological advance research.
 
-[Continuous World Generation in No Man's Sky](https://www.youtube.com/watch?v=sCRzxEEcO2Y)
+The project has two schedule:
+[Technical PreResearch](https://github.com/BackToGround/XGame/projects/1)
 
-[Building Worlds in No Man's Sky Using Math(s) ](https://www.youtube.com/watch?v=C9RyEiEzMiU&t=751s)
+[Game Plan  Filter cards   Show menu  Add cards  Fullscreen   ](https://github.com/BackToGround/XGame/projects/2)
 
-[Tribute - Journey!](https://www.shadertoy.com/view/ldlcRf)
-
-[GDC 2013: John Edwards - "Sand Rendering in Journey"](https://archive.org/details/GDC2013Edwards)
-
-[Eve Arrives](https://www.shadertoy.com/view/llsXRX)
-
-[Frozen wasteland](https://www.shadertoy.com/view/Xls3D2)
-
-[Distance Field Raymarcher for Unity](https://github.com/Flafla2/Generic-Raymarch-Unity)
-
-[uRaymarching](https://github.com/hecomi/uRaymarching)
-
-[Understanding Colors](https://www.blenderguru.com/tutorials/understanding-colors)
 
 
