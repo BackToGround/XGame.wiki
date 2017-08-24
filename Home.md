@@ -3,9 +3,10 @@ The core of the game is “create with no artist”,So We just make the technolo
 documents from GDC or ShaderToy or github. In the early state we will with the technological advance research.
 
 The project has two schedule:
-[Technical PreResearch](https://github.com/BackToGround/XGame/projects/1)
+* [Technical PreResearch](https://github.com/BackToGround/XGame/projects/1)
+* [Game Plan  Filter cards   Show menu  Add cards  Fullscreen   ](https://github.com/BackToGround/XGame/projects/2)
 
-[Game Plan  Filter cards   Show menu  Add cards  Fullscreen   ](https://github.com/BackToGround/XGame/projects/2)
+
 
 
 
