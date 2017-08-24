@@ -1,1 +1,1 @@
-[Hands-On: Xing – The Land Beyond Is An Atmospheric VR Puzzle Game About The Afterlife](https://uploadvr.com/xing-land-beyond-atmospheric-vr-puzzle/)
+[XING: The Land Beyond](http://store.steampowered.com/app/299400/XING_The_Land_Beyond/)
