@@ -4,7 +4,7 @@ documents from GDC or ShaderToy or github. In the early state we will with the t
 
 The project has two schedule:
 * [Technical PreResearch](https://github.com/BackToGround/XGame/projects/1?fullscreen=true)
-* [Game Plan](https://github.com/BackToGround/XGame/projects/2?fullscreen=true)
+* [XGame Plan Ⅰ](https://github.com/BackToGround/XGame/projects/2?fullscreen=true)
 
 
 
