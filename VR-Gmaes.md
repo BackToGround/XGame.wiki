@@ -1,1 +1,1 @@
-[XING: The Land Beyond](https://xingthegame.blogspot.jp/)
+[XING: The Land Beyond](https://xingthegame.blogspot.hk/2012/06/welcome-to-xing-blog.html)
