@@ -11,3 +11,5 @@
 [Procedural tools: houdini](https://www.youtube.com/watch?v=kwEjwe6zVRE&list=PLXNFA1EysfYnYzLdTxO221GgJPcAVeSy_)
 
 [【CEDEC2016】Houdini for Tech Artists](https://www.youtube.com/watch?v=V7zZoXvk29s)
+
+[Procedural Level Building in UE4 with Houdini](https://80.lv/articles/procedural-level-building-in-ue4-with-houdini/)
