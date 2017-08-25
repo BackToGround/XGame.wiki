@@ -9,3 +9,5 @@
 [curved-paths](http://www.redblobgames.com/articles/curved-paths/)
 
 [Procedural tools: houdini](https://www.youtube.com/watch?v=kwEjwe6zVRE&list=PLXNFA1EysfYnYzLdTxO221GgJPcAVeSy_)
+
+[【CEDEC2016】Houdini for Tech Artists](https://www.youtube.com/watch?v=V7zZoXvk29s)
