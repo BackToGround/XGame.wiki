@@ -1,3 +1,5 @@
+perlin noise.(gen terrain height map)
+
 3d texture noise.(fog/cloud)
 
 vertex texture fetch.(terrain vertex)
