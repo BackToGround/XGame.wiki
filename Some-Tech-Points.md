@@ -12,4 +12,4 @@ vertex texture fetch.(terrain vertex)
 
 [Voxel Cone Tracing](http://www.geeks3d.com/20121214/voxel-cone-tracing-global-illumination-in-opengl-4-3/).(GI)
 
-[Panda3D RenderPipeline](https://github.com/tobspr/RenderPipeline)
+[Panda3D RenderPipeline](https://github.com/tobspr/RenderPipeline).(Deferred Realtime Rendering Pipeline with Physically Based Shading for the Panda3D Game Engine)
