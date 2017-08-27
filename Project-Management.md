@@ -7,3 +7,7 @@
 [经历3个失败的游戏创业公司，我所亲历的痛与教训](http://www.jianshu.com/p/a8baf2fa9e89)
 
 [创业团队的项目管理，如何面向开发人员优化](http://mp.weixin.qq.com/s?__biz=MzA4NTU2MTg3MQ==&mid=2655159792&idx=1&sn=6905f0ddae406e45b9d81e9da4e408a9&chksm=84602290b317ab86c608164264b0984a08d1c145ef14f142b920e2adf96c2379300031a08ea4&scene=27#wechat_redirect)
+
+[刘大双谈项目管理](http://www.infoq.com/cn/interviews/lds-project-management)
+
+[DevOps的前世今生](http://mp.weixin.qq.com/s?__biz=MzIzNjUxMzk2NQ==&mid=2247483766&idx=1&sn=ef44335bcc3b46867500c0b2b8d6aaee&scene=27#wechat_redirect)
