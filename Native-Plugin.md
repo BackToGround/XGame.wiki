@@ -2,4 +2,4 @@
 
 [Real-Time Image Capture in Unity](https://medium.com/google-developers/real-time-image-capture-in-unity-458de1364a4c)
 
-[Android View to Open GL Rendering](https://github.com/ArtemBogush/AndroidViewToGLRendering)
+[Render ANY* Android View to an OpenGL Texture](http://www.felixjones.co.uk/neo%20website/Android_View/)
