@@ -2,4 +2,4 @@
 
 [Real-Time Image Capture in Unity](https://medium.com/google-developers/real-time-image-capture-in-unity-458de1364a4c)
 
-[Render ANY* Android View to an OpenGL Texture](http://www.felixjones.co.uk/neo%20website/Android_View/)
+[Android Webview Texture (VR compatible)](https://jerome.gangneux.net/projects/2017-02-android-vr-webview/)
