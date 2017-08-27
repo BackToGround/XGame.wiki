@@ -1,1 +1,0 @@
-[BIGWORLD SERVER](http://bigworldtech.com/en/technology/bigworld-server/)
