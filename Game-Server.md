@@ -1,1 +1,1 @@
-[游戏并发编程的思想变革](http://www.infoq.com/cn/presentations/the-game-concurrent-programming-ideas-change)
+[BIGWORLD SERVER](http://bigworldtech.com/en/technology/bigworld-server/)
