@@ -5,3 +5,5 @@
 [赵青-《剑侠情缘网络版》开发回顾](http://www.cnblogs.com/geniusalex/archive/2010/07/13/1940476.html)
 
 [经历3个失败的游戏创业公司，我所亲历的痛与教训](http://www.jianshu.com/p/a8baf2fa9e89)
+
+[创业团队的项目管理，如何面向开发人员优化](http://mp.weixin.qq.com/s?__biz=MzA4NTU2MTg3MQ==&mid=2655159792&idx=1&sn=6905f0ddae406e45b9d81e9da4e408a9&chksm=84602290b317ab86c608164264b0984a08d1c145ef14f142b920e2adf96c2379300031a08ea4&scene=27#wechat_redirect)
