@@ -1,1 +1,1 @@
-[What I learned from DayDream ](https://user.qzone.qq.com/714038251/infocenter)
+[What I learned from DayDream ](http://user.qzone.qq.com/714038251/blog/1467537439)
