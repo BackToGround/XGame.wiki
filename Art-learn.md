@@ -6,4 +6,4 @@
 
 [Secrets of Realistic Look in Real-Time Scene](https://80.lv/articles/secrets-of-realistic-look-in-real-time-scene/)
 
-[【有画快说】第十一集 色彩的知识总结](https://v.youku.com/v_show/id_XMTY3MTIyNzU2MA==.html?spm=a2h0j.8191423.playlist_content.5!10~5~5~A&&f=27680783&from=y1.2-3.4.10)
+[有画快说](http://gad.qq.com/content/coursedetail/7082805)
