@@ -6,4 +6,4 @@
 
 [Secrets of Realistic Look in Real-Time Scene](https://80.lv/articles/secrets-of-realistic-look-in-real-time-scene/)
 
-[有画快说](http://gad.qq.com/content/coursedetail/7082805)
+[名动漫](http://study.163.com/provider/972310/index.htm)
