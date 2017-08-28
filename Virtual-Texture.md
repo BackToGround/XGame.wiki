@@ -1,1 +1,0 @@
-[How can virtual texturing actually be efficient?](https://computergraphics.stackexchange.com/questions/1768/how-can-virtual-texturing-actually-be-efficient)
