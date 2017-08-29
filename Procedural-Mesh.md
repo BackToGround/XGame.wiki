@@ -9,3 +9,5 @@
 [curved-paths](http://www.redblobgames.com/articles/curved-paths/)
 
 [Procedural Level Building in UE4 with Houdini](https://80.lv/articles/procedural-level-building-in-ue4-with-houdini/)
+
+[Terrain Rendering in Frostbite using Procedural Shader Splatting (Siggraph 2007)](https://www.slideshare.net/repii/terrain-rendering-in-frostbite-using-procedural-shader-splatting-presentation)
