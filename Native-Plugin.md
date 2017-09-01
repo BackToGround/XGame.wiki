@@ -7,3 +7,5 @@
 [Android Webview Texture (VR compatible)](https://jerome.gangneux.net/projects/2017-02-android-vr-webview/)
 
 [AsyncTextureReader](https://github.com/SlightlyMad/AsyncTextureReader)
+
+[UnityRealSenseNativeTexture](https://github.com/GameTechDev/UnityRealSenseNativeTexture)
