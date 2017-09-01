@@ -5,3 +5,5 @@
 [Real-Time Image Capture in Unity](https://medium.com/google-developers/real-time-image-capture-in-unity-458de1364a4c)
 
 [Android Webview Texture (VR compatible)](https://jerome.gangneux.net/projects/2017-02-android-vr-webview/)
+
+[AsyncTextureReader](https://github.com/SlightlyMad/AsyncTextureReader)
