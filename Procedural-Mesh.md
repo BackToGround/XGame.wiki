@@ -11,3 +11,5 @@
 [Procedural Level Building in UE4 with Houdini](https://80.lv/articles/procedural-level-building-in-ue4-with-houdini/)
 
 [Terrain Rendering in Frostbite using Procedural Shader Splatting (Siggraph 2007)](https://www.slideshare.net/repii/terrain-rendering-in-frostbite-using-procedural-shader-splatting-presentation)
+
+[Use procedural in Unreal Engine](https://www.youtube.com/watch?v=brYImt7AnlA&index=3&list=PLIIeRphtHkg3GERadKenMU1JFKx9klR2S)
