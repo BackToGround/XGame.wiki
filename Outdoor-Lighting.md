@@ -6,4 +6,5 @@
 
 [Lighting Box (NextGen Lighting) ](https://forum.unity3d.com/threads/50-off-lighting-box-nextgen-lighting-released.475644/)
 
-[Lighting up HDR and advanced color in DirectX](https://channel9.msdn.com/events/Build/2017/P4061?term=directx)
+[Precomputed Atmospheric Scattering](http://www-ljk.imag.fr/Publications/Basilic/com.lmc.publi.PUBLI_Article@11e7cdda2f7_f64b69/article.pdf)
+
