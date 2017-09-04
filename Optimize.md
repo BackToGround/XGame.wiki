@@ -3,3 +3,5 @@
 [Mali Performance 5: An Application's Performance Responsibilities](https://community.arm.com/graphics/b/blog/posts/mali-performance-5-an-application-s-performance-responsibilities)
 
 [Unite Europe 2016 - AAA Scenes into VR - tips and tricks](https://www.youtube.com/watch?time_continue=698&v=2hCPS2gs1L8)
+
+[Jodie Azhar - How artists make video games look good and run fast - Norwich Gaming Festival 2017](https://www.youtube.com/watch?v=Pte2pjfTwbM)
