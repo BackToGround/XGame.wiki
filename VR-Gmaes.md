@@ -1,1 +1,5 @@
-[XING: The Land Beyond](https://xingthegame.blogspot.hk/2012/06/welcome-to-xing-blog.html)
+[XING: The Land Beyond](https://www.echo.games/)
+
+[Lone Echo](https://www.echo.games/)
+
+[The Colonists](http://thecolonistsgame.com/)
