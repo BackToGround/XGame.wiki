@@ -12,3 +12,4 @@
 
 [ kode80 Clouds](http://kode80.com/blog/2016/04/19/kode80-clouds-1-1-0%20copy/index.html)
 
+[In Praxis… Atmosphere Revisited](http://reset-game.net/?p=752)
