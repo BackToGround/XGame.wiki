@@ -10,6 +10,6 @@
 
 [Atmospheric scattering and “volumetric fog” algorithm – part 1](https://www.gamasutra.com/blogs/BartlomiejWronski/20141208/226295/Atmospheric_scattering_and_volumetric_fog_algorithm__part_1.php)
 
-[ kode80 Clouds](http://kode80.com/blog/2016/04/19/kode80-clouds-1-1-0%20copy/index.html)
+[Bart Wronski Blog](https://bartwronski.com/publications/)
 
 [In Praxis… Atmosphere Revisited](http://reset-game.net/?p=752)
