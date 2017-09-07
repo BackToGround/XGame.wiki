@@ -13,3 +13,5 @@
 [Bart Wronski Blog](https://bartwronski.com/publications/)
 
 [In Praxis… Atmosphere Revisited](http://reset-game.net/?p=752)
+
+[Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
