@@ -16,4 +16,4 @@
 
 [Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
 
-[Chapter 16. Accurate Atmospheric Scattering](https://developer.nvidia.com/gpugems/GPUGems2/gpugems2_chapter16.html)
+[Flexible Physical Accurate Atmosphere Scattering](https://atomworld.wordpress.com/2014/12/22/flexible-physical-accurate-atmosphere-scattering-part-1/)
