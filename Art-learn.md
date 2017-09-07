@@ -7,3 +7,5 @@
 [Secrets of Realistic Look in Real-Time Scene](https://80.lv/articles/secrets-of-realistic-look-in-real-time-scene/)
 
 [名动漫](http://study.163.com/provider/972310/index.htm)
+
+[All art by Simon Stålenhag.](http://www.simonstalenhag.se/)
