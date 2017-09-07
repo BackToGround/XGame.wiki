@@ -15,3 +15,5 @@
 [In Praxis… Atmosphere Revisited](http://reset-game.net/?p=752)
 
 [Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
+
+[Unity: Planetary Atmospheric Scattering](https://www.youtube.com/watch?v=cUIFVS0IgBE)
