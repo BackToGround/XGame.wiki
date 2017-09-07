@@ -16,4 +16,4 @@
 
 [Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
 
-[Unity: Planetary Atmospheric Scattering](https://www.youtube.com/watch?v=cUIFVS0IgBE)
+[Chapter 16. Accurate Atmospheric Scattering](https://developer.nvidia.com/gpugems/GPUGems2/gpugems2_chapter16.html)
