@@ -16,4 +16,4 @@
 
 [Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
 
-[Flexible Physical Accurate Atmosphere Scattering](https://atomworld.wordpress.com/2014/12/22/flexible-physical-accurate-atmosphere-scattering-part-1/)
+[tmospheric Scattering in The Blacksmith](https://blogs.unity3d.com/cn/2015/05/28/atmospheric-scattering-in-the-blacksmith/)
