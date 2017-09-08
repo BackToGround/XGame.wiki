@@ -5,3 +5,5 @@
 [The Colonists](http://thecolonistsgame.com/)
 
 [Reset](http://reset-game.net/?m=201704)
+
+[Leaving Lyndow DevBlog](http://www.eastshade.com/devblog/)
