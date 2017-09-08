@@ -9,5 +9,3 @@
 [Leaving Lyndow DevBlog](http://www.eastshade.com/devblog/)
 
 [DUAL UNIVERSE](https://devblog.dualthegame.com/)
-
-[Pine Design](https://www.twirlbound.com/pine/blogs.php?category=Design)
