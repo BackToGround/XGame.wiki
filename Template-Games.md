@@ -8,4 +8,4 @@
 
 [Leaving Lyndow DevBlog](http://www.eastshade.com/devblog/)
 
-[DUAL UNIVERSE](https://www.dualthegame.com/)
+[DUAL UNIVERSE](https://devblog.dualthegame.com/)
