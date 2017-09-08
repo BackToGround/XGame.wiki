@@ -9,3 +9,5 @@
 [名动漫](http://study.163.com/provider/972310/index.htm)
 
 [All art by Simon Stålenhag.](http://www.simonstalenhag.se/)
+
+[Zhu Feng 概念设计 Design for Science Fiction](https://soundoer.com/2017/07/15/zhu-feng-design-cinema-design-for-science-fiction/)
