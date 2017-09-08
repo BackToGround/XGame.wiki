@@ -17,3 +17,5 @@
 [Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
 
 [tmospheric Scattering in The Blacksmith](https://blogs.unity3d.com/cn/2015/05/28/atmospheric-scattering-in-the-blacksmith/)
+
+[UNIGINE 2.4: New Multi-Layered Volumetric Clouds, New Terrain, Oil Refinery Demo](https://developer.unigine.com/en/devlog/20170206-unigine-2.4)
