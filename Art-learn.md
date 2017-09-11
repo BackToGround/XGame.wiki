@@ -1,3 +1,4 @@
+[An impromptu visit from Mr Barry Morgan in Pitt Street!](https://www.youtube.com/watch?v=NoBlQyTkJXA&list=PLG4DzjUqDXUq10QaXjpt1oGA1LCWGJzBx&index=10)
 [understanding-colors](https://www.blenderguru.com/tutorials/understanding-colors)
 
 [Three point lighting](http://www.mediacollege.com/lighting/three-point/)
