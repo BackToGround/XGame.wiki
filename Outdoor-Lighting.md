@@ -1,5 +1,3 @@
-[航天爱好者网](http://www.spaceflightfans.cn/)
-
 [NASA TV](https://www.nasa.gov/multimedia/nasatv/#public)
 
 [Outdoors lighting](http://www.iquilezles.org/www/articles/outdoorslighting/outdoorslighting.htm)
