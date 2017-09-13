@@ -11,3 +11,5 @@
 [Leaving Lyndow DevBlog](http://www.eastshade.com/devblog/)
 
 [DUAL UNIVERSE](https://www.dualthegame.com/)
+
+[planet-nomads](https://www.planet-nomads.com/)
