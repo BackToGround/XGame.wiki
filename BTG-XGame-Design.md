@@ -1,10 +1,21 @@
 # BTG XGame游戏设计
 
-## 玩法设计
+## 同类型游戏分析
+
+### ASTRONEER
+
+主要特点：玩家自由编辑地形、可以多人合作 <br />
+主要缺点：玩家探索星球欲望不足，游戏可体验时长太短，
+
+### Space Engineers
+主要特点：物理引擎效果好，系统丰富
+主要缺点：优化不足
 
 
 # 参考链接
 [ASTRONEER游戏测评](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
+
+[Space Engineers](http://www.spaceengineersgame.com/about.html)
 
 [What I learned from DayDream ](http://user.qzone.qq.com/714038251/blog/1467537439)
 
