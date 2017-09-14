@@ -1,5 +1,7 @@
 [ASTRONEER](https://astroneer.space/)
 
+[Space Engineers](http://store.steampowered.com/app/244850/Space_Engineers/)
+
 [Elite Dangerous](https://www.elitedangerous.com/)
 
 [Lone Echo](https://www.echo.games/)
