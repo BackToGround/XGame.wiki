@@ -11,11 +11,17 @@
 主要特点：玩家自定义飞船，物理引擎效果好，系统丰富  <br />
 主要缺点：优化不足
 
+### Kerbal Space Program
+主要特点：玩家自定义MOD、模拟真实太空
+主要缺点：画质太差
+
 
 # 参考链接
-[ASTRONEER游戏测评](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
+[ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
-[Space Engineers游戏测评](https://steamcommunity.com/app/244850/reviews/?browsefilter=toprated&snr=1_5_reviews_)
+[Space Engineers游戏评测](https://steamcommunity.com/app/244850/reviews/?browsefilter=toprated&snr=1_5_reviews_)
+
+[Kerbal Space Program游戏评测](https://steamcommunity.com/app/220200/reviews/)
 
 [What I learned from DayDream ](http://user.qzone.qq.com/714038251/blog/1467537439)
 
