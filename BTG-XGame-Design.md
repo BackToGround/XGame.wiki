@@ -28,3 +28,5 @@
 [Guidelines for Immersive Virtual Reality Experiences](https://software.intel.com/en-us/articles/guidelines-for-immersive-virtual-reality-experiences)
 
 [SIGGRAPH 2017 Real Time Live](https://www.youtube.com/watch?v=hpuEdXn_M0Q)
+
+[Unite 2013 - Building a new universe in Kerbal Space Program](https://www.youtube.com/watch?v=mXTxQko-JH0)
