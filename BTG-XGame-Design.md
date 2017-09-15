@@ -21,7 +21,7 @@
 
 [Space Engineers游戏评测](https://steamcommunity.com/app/244850/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
-[Kerbal Space Program | I-Beamlive in Frugality](https://www.youtube.com/watch?time_continue=426&v=SWZmwWfrlRk)
+[Kerbal Space Program - Part 1 | I'M AN ASTRONAUT!!](https://www.youtube.com/watch?v=TWzg4VGm5Xk&list=PLMBYlcH3smRx4u8jZWW-dQHRWXTCX2FCK)
 
 [What I learned from DayDream ](http://user.qzone.qq.com/714038251/blog/1467537439)
 
