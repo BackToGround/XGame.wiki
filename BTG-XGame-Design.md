@@ -44,6 +44,10 @@ VR沉浸体验 <br />
 主要特点： 大规模作战，大兵团作战<br />
 主要缺点： 缺乏玩家自定义内容
 
+### Planetary Annihilation: TITANS
+主要特点： 星球级对抗
+主要缺点： 缺乏玩家自定义内容
+
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
