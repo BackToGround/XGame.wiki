@@ -1,7 +1,7 @@
 # BTG XGame游戏设计
 
 ## XGame游戏定位
-硬件：       针对中高端VR头显（VR头盔2000元以上）<br />
+硬件：       针对中高端VR头显（价格2000元以上）<br />
 游戏运行环境：Windows10 with a DirectX 11 or DirectX 12 graphics API and Shader Model 5.0 GPU <br />
 发布平台：    SteamVR
 
