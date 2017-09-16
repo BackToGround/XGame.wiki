@@ -11,3 +11,5 @@
 [刘大双谈项目管理](http://www.infoq.com/cn/interviews/lds-project-management)
 
 [DevOps的前世今生](http://mp.weixin.qq.com/s?__biz=MzIzNjUxMzk2NQ==&mid=2247483766&idx=1&sn=ef44335bcc3b46867500c0b2b8d6aaee&scene=27#wechat_redirect)
+
+[开发经验 假定角色需求](https://mr-kelly.github.io/KSFramework/advanced/roles/)
