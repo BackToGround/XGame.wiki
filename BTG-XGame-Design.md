@@ -41,11 +41,11 @@ VR沉浸体验 <br />
 主要缺点：画质太差
 
 ### Supreme Commander2
-主要特点： 大规模作战，大兵团作战<br />
+主要特点： 大规模作战，大兵团作战 <br />
 主要缺点： 缺乏玩家自定义内容
 
 ### Planetary Annihilation: TITANS
-主要特点： 星球级对抗
+主要特点： 星球级对抗     <br />
 主要缺点： 缺乏玩家自定义内容
 
 # 参考链接
@@ -56,6 +56,8 @@ VR沉浸体验 <br />
 [Kerbal Space Program游戏评测](https://steamcommunity.com/app/220200/reviews/)
 
 [Supreme Commander 2](http://store.steampowered.com/app/40100/Supreme_Commander_2/)
+
+[Planetary Annihilation: TITANS](http://store.steampowered.com/app/386070/Planetary_Annihilation_TITANS/)
 
 [第八期西山居技术沙龙，游戏体验设计，创造情感的魅力](http://mp.weixin.qq.com/s?__biz=MzI1NTU5NDUzMA==&mid=2247484455&idx=1&sn=a02c02dbd40ccf45cc24bb9e4f056aa4&chksm=ea32dd6add45547c8adfa73ba1c2717ba502f8a864f4e7e8621e8c3800cff99e76ff0847d250&mpshare=1&scene=1&srcid=0916YDFzGGMUzLkQoOaeont8#rd)
 
