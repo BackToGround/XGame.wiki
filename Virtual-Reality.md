@@ -9,3 +9,5 @@
 [Enhancing VR Immersion with the CPU in Star Trek™: Bridge Crew](https://software.intel.com/en-us/articles/enhancing-vr-immersion-with-the-cpu-in-star-trek-bridge-crew)
 
 [GPU Zen](https://gpuzen.blogspot.hk/)
+
+[SIGGRAPH 2017 Real Time Live](https://www.youtube.com/watch?v=hpuEdXn_M0Q)
