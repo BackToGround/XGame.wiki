@@ -16,4 +16,4 @@
 
 [Oculus Best Practices](https://developer.oculus.com/design/latest/concepts/book-bp/)
 
-[John Carmack: Steps to Avoid Aliasing in VR](https://news.ycombinator.com/item?id=12183340)
+[John Carmack: Steps to Avoid Aliasing in VR](https://www.facebook.com/permalink.php?story_fbid=1818885715012604&id=100006735798590)
