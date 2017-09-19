@@ -25,3 +25,5 @@ We used to forward rendering in the development of mobile game,the problem is th
 [John Carmack: Steps to Avoid Aliasing in VR](https://www.facebook.com/permalink.php?story_fbid=1818885715012604&id=100006735798590)
 
 [The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
+
+[Temporal Reprojection Anti-Aliasing](https://github.com/playdeadgames/temporal/)
