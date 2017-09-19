@@ -1,6 +1,6 @@
 # XGame Story
 
-#参考链接
+# 参考链接
 ## In game
 
 [HOW TO WRITE A GOOD GAME STORY](http://www.paladinstudios.com/2012/08/06/how-to-write-a-good-game-story-and-get-filthy-rich/)
