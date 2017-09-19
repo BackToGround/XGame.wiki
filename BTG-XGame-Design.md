@@ -52,7 +52,7 @@ VR沉浸体验 <br />
 主要特点：RTS + FPS玩法 <br />
 主要缺点：不支持中文
 
-### earth light
+### Earth Light
 主要特点：真实感画面 <br />
 主要缺点：还在Demo阶段
 
