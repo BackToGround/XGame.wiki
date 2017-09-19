@@ -3,6 +3,9 @@
 ## What We Had Try
 We used to forward rendering in the development of mobile game,the problem is that dynamic lighting is too expensive so we must baked all of the light in the lightmap or lightprobe. Before VR come to be an important thing,Unreal engine4 even do't support forward rendering,I think that's why unreal engine4 looks beautiful but few people will use it to make a mobile game. But XGame is not a mobile game(see XGame Design), so we can use deffer render?Yeah,I had try,but the result is that we can get the wonderful graphic but with obvious anti aliasing,I tried use all kind's of XXAA I can find,all of they work well in the mono render unless in VR,I also think make the graphic solid is more import to beautiful.So go back to the forward rendering with nothing change?Valve had published a unity plugin called The Lab Render show what they do in the VR Game of Robot Repair,So dynamic lighting even dynamic shadow can use in forward render with some limit if use the valve's render plugin.This is what we choice now.
 
+## XGame Render Pipeline
+Forward Render + 8X MSAA + PBR Material
+
 # Reference
 [The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
 
