@@ -7,3 +7,5 @@
 [Unite Europe 2016 - AAA Scenes into VR - tips and tricks](https://www.youtube.com/watch?time_continue=698&v=2hCPS2gs1L8)
 
 [Jodie Azhar - How artists make video games look good and run fast - Norwich Gaming Festival 2017](https://www.youtube.com/watch?v=Pte2pjfTwbM)
+
+[Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://www.youtube.com/watch?v=mQ2KTRn4BMI)
