@@ -15,3 +15,5 @@
 [Virtual Reality Best Practices](https://docs.unrealengine.com/latest/INT/Platforms/VR/ContentSetup/)
 
 [Oculus Best Practices](https://developer.oculus.com/design/latest/concepts/book-bp/)
+
+[SteamVR Vive Development: MSAA, Deferred Rendering, and Lighting](http://answers.unity3d.com/questions/1219091/steamvr-vive-development-msaa-deferred-rendering-a.html)
