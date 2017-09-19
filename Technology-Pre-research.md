@@ -1,0 +1,84 @@
+# Optimize
+[GPU Performance for Game Artists](http://fragmentbuffer.com/gpu-performance-for-game-artists/)
+
+[GPU Processing Budget Approach to Game Development](https://community.arm.com/graphics/b/blog/posts/gpu-processing-budget-approach-to-game-development?utm_source=Social&utm_medium=organic&utm_campaign=mpg)
+
+[Mali Performance 5: An Application's Performance Responsibilities](https://community.arm.com/graphics/b/blog/posts/mali-performance-5-an-application-s-performance-responsibilities)
+
+[Unite Europe 2016 - AAA Scenes into VR - tips and tricks](https://www.youtube.com/watch?time_continue=698&v=2hCPS2gs1L8)
+
+[Jodie Azhar - How artists make video games look good and run fast - Norwich Gaming Festival 2017](https://www.youtube.com/watch?v=Pte2pjfTwbM)
+
+[Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://www.youtube.com/watch?v=mQ2KTRn4BMI)
+
+# Native Plugin
+[[OUUG] - Karman Interactive - Native Plugins In Unity](https://www.youtube.com/watch?v=KDBeQY9-TIE)
+
+[Native Texture Renderer](https://www.assetstore.unity3d.com/en/?&_ga=2.20180797.460390623.1500291765-2074879060.1495002930#!/content/92249)
+
+[Real-Time Image Capture in Unity](https://medium.com/google-developers/real-time-image-capture-in-unity-458de1364a4c)
+
+[Android Webview Texture (VR compatible)](https://jerome.gangneux.net/projects/2017-02-android-vr-webview/)
+
+[AsyncTextureReader](https://github.com/SlightlyMad/AsyncTextureReader)
+
+[UnityRealSenseNativeTexture](https://github.com/GameTechDev/UnityRealSenseNativeTexture)
+
+# Learn from 《No man's sky》
+[Continuous World Generation in No Man's Sky](https://www.youtube.com/watch?v=sCRzxEEcO2Y)
+
+[Building Worlds in No Man's Sky Using Math(s)](https://www.youtube.com/watch?v=C9RyEiEzMiU&t=751s)
+
+# Outdoor Lighting
+[NASA TV](https://www.nasa.gov/multimedia/nasatv/#public)
+
+[Outdoors lighting](http://www.iquilezles.org/www/articles/outdoorslighting/outdoorslighting.htm)
+
+[Cloud Rendering Sample](https://software.intel.com/en-us/blogs/2014/03/31/cloud-rendering-sample)
+
+[Outdoor Light Scattering Sample Update](https://software.intel.com/en-us/blogs/2013/09/19/otdoor-light-scattering-sample-update)
+
+[Lighting Box (NextGen Lighting) ](https://forum.unity3d.com/threads/50-off-lighting-box-nextgen-lighting-released.475644/)
+
+[Precomputed Atmospheric Scattering](http://www-ljk.imag.fr/Publications/Basilic/com.lmc.publi.PUBLI_Article@11e7cdda2f7_f64b69/article.pdf)
+
+[Atmospheric scattering and “volumetric fog” algorithm – part 1](https://www.gamasutra.com/blogs/BartlomiejWronski/20141208/226295/Atmospheric_scattering_and_volumetric_fog_algorithm__part_1.php)
+
+[Bart Wronski Blog](https://bartwronski.com/publications/)
+
+[In Praxis… Atmosphere Revisited](http://reset-game.net/?p=752)
+
+[Improved Moment Shadow Maps for Translucent Occluders, Soft Shadows and Single Scattering](http://jcgt.org/published/0006/01/03/)
+
+[tmospheric Scattering in The Blacksmith](https://blogs.unity3d.com/cn/2015/05/28/atmospheric-scattering-in-the-blacksmith/)
+
+[UNIGINE 2.4: New Multi-Layered Volumetric Clouds, New Terrain, Oil Refinery Demo](https://developer.unigine.com/en/devlog/20170206-unigine-2.4)
+
+# Procedural Mesh
+[A good start to learn Procedural mesh](http://jayelinda.com/)
+
+[3D Terrain Generation with Perlin Noise in Processing](https://www.youtube.com/watch?v=IKB1hWWedMk)
+
+[Unite Europe 2016 - The Power of Procedural Meshes](https://www.youtube.com/watch?v=nJO9qTjR3UI)
+
+[Unite Europe 2016 - Procedural Content Generation in Unity](https://www.youtube.com/watch?v=F2TfRaZ6COQ)
+
+[curved-paths](http://www.redblobgames.com/articles/curved-paths/)
+
+[Procedural Level Building in UE4 with Houdini](https://80.lv/articles/procedural-level-building-in-ue4-with-houdini/)
+
+[Terrain Rendering in Frostbite using Procedural Shader Splatting (Siggraph 2007)](https://www.slideshare.net/repii/terrain-rendering-in-frostbite-using-procedural-shader-splatting-presentation)
+
+[Procedural Building System in Unreal Engine 4](https://www.youtube.com/watch?v=MlR2geuzPXI&list=PLIIeRphtHkg3GERadKenMU1JFKx9klR2S&index=2)
+
+# Raymarching
+
+[Raymarching Distance Fields: Concepts and Implementation in Unity](https://flafla2.github.io/2016/10/01/raymarching.html)
+
+[A basic tutorial of shadertoy](http://hughsk.io/fragment-foundry/chapters/01-hello-world.html)
+
+[A guide to writing a ray marcher](https://www.shadertoy.com/view/MdBfRK)
+
+[NVScene 2015 Session: How to Create Content with Signed Distance Functions (Johann Korndorfer)](https://www.youtube.com/watch?v=s8nFqwOho-s&list=FLXjcnMS6vU193V4hb1gzksA&index=2)
+
+[UnityRaymarchingCollision](https://github.com/hecomi/UnityRaymarchingCollision)
