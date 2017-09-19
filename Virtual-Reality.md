@@ -16,4 +16,4 @@
 
 [Oculus Best Practices](https://developer.oculus.com/design/latest/concepts/book-bp/)
 
-[SteamVR Vive Development: MSAA, Deferred Rendering, and Lighting](http://answers.unity3d.com/questions/1219091/steamvr-vive-development-msaa-deferred-rendering-a.html)
+[John Carmack: Steps to Avoid Aliasing in VR](https://news.ycombinator.com/item?id=12183340)
