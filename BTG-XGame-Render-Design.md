@@ -7,6 +7,7 @@ We used to forward rendering in the development of mobile game,the problem is th
 Single-Pass Forward Rendering and MSAA <br />
 Adaptive Quality <br />
 GPU Flushing <br />
+Single-Pass Stereo rendering
 PBR
 
 
