@@ -9,6 +9,8 @@
 
 [Unity 2017 - Dolly Track Cinemachine [C#][Tutorial]](https://www.youtube.com/watch?v=IFeKFr4kOkc&feature=youtu.be&utm_content=bufferfcfb1&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
+[THE 25 BIGGEST INNOVATIONS IN GENRE STORYTELLING](http://www.syfy.com/syfywire/the-25-biggest-innovations-in-genre-storytelling?utm_content=buffer87513&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+
 ## Out of game
 http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
 
