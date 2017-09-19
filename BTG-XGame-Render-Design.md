@@ -8,7 +8,7 @@ Single-Pass Forward Rendering and MSAA <br />
 Adaptive Quality <br />
 GPU Flushing <br />
 Single-Pass Stereo rendering <br />
-PBR <br />
+Physically Based Rendering <br />
 
 # Reference
 [The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
