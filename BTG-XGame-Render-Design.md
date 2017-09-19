@@ -7,9 +7,8 @@ We used to forward rendering in the development of mobile game,the problem is th
 Single-Pass Forward Rendering and MSAA <br />
 Adaptive Quality <br />
 GPU Flushing <br />
-Single-Pass Stereo rendering
-PBR
-
+Single-Pass Stereo rendering <br />
+PBR <br />
 
 # Reference
 [The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
