@@ -13,3 +13,5 @@
 [SIGGRAPH 2017 Real Time Live](https://www.youtube.com/watch?v=hpuEdXn_M0Q)
 
 [Virtual Reality Best Practices](https://docs.unrealengine.com/latest/INT/Platforms/VR/ContentSetup/)
+
+[Oculus Best Practices](https://developer.oculus.com/design/latest/concepts/book-bp/)
