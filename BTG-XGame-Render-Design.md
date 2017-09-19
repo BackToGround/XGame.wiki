@@ -4,6 +4,8 @@
 We used to forward rendering in the development of mobile game,the problem is that dynamic lighting is too expensive so we must baked all of the light in the lightmap or lightprobe. Before VR come to be an important thing,Unreal engine4 even do't support forward rendering,I think that's why unreal engine4 looks beautiful but few people will use it to make a mobile game. But XGame is not a mobile game(see XGame Design), so we can use deffer render?Yeah,I had try,but the result is that we can get the wonderful graphic but with obvious anti aliasing,I tried use all kind's of XXAA I can find,all of they work well in the mono render unless in VR,I think forward rendering with MSAA is the right combine to meet our need of quality,I also think make the graphic solid is more import to beautiful.Valve had published a unity plugin called The Lab Render show what they do in the VR Game of Robot Repair,So dynamic lighting even dynamic shadow can use in forward with some limit if use the valve's render plugin.This is what we choice now.
 
 # Reference
+[The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
+
 [Creator of Doom John Carmack shows his reality at E3 2012](https://www.youtube.com/watch?v=GVDXXfbz3QE)
 
 [VR Distortion Correction Using Vertex Displacement for Cardboard Apps - Google I/O 2016](https://www.youtube.com/watch?v=yJVkdsZc9YA&index=57&list=FLXjcnMS6vU193V4hb1gzksA)
@@ -23,7 +25,5 @@ We used to forward rendering in the development of mobile game,the problem is th
 [Oculus Best Practices](https://developer.oculus.com/design/latest/concepts/book-bp/)
 
 [John Carmack: Steps to Avoid Aliasing in VR](https://www.facebook.com/permalink.php?story_fbid=1818885715012604&id=100006735798590)
-
-[The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
 
 [Temporal Reprojection Anti-Aliasing](https://github.com/playdeadgames/temporal/)
