@@ -80,3 +80,5 @@ VR沉浸体验 <br />
 [Guidelines for Immersive Virtual Reality Experiences](https://software.intel.com/en-us/articles/guidelines-for-immersive-virtual-reality-experiences)
 
 [Unite 2013 - Building a new universe in Kerbal Space Program](https://www.youtube.com/watch?v=mXTxQko-JH0)
+
+[梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
