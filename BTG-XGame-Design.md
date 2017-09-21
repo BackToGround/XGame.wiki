@@ -62,6 +62,10 @@ VR沉浸体验 <br />
 ### O! My Genesis VR
 主要特点：卡通卖萌 <br />
 
+## Oculus VR
+### Star Trek™: Bridge Crew
+主要特点：多人组队开飞船
+
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
@@ -80,6 +84,8 @@ VR沉浸体验 <br />
 [Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
 
 [O! My Genesis VR](https://store.playstation.com/#!/en-us/games/o-my-genesis-vr/cid=UP5010-CUSA06653_00-USA0000000000000)
+
+[Star Trek™: Bridge Crew](https://www.oculus.com/experiences/rift/1056843937708939/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
