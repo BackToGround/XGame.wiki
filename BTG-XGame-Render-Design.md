@@ -36,3 +36,5 @@ Physically Based Rendering <br />
 [Temporal Reprojection Anti-Aliasing](https://github.com/playdeadgames/temporal/)
 
 [Technical Artist Learning Bookmark：PBR](https://tachen.github.io/tachen.github.io/2017/09/04/Technology-Artist-Learning-Bookmark-PBR/)
+
+[Getting Started in VR | Live Training | Unreal Engine](https://www.youtube.com/watch?v=afodIcU_vK4)
