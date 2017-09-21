@@ -69,6 +69,9 @@ VR沉浸体验 <br />
 ### Base Blitz
 主要特点：沙盘型轻度RTS
 
+### Brass Tactics
+主要特点：中型深度RTS
+
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
@@ -91,6 +94,8 @@ VR沉浸体验 <br />
 [Star Trek™: Bridge Crew](https://www.oculus.com/experiences/rift/1056843937708939/)
 
 [Base Blitz](https://www.oculus.com/experiences/rift/1487646731309118/)
+
+[Brass Tactics](https://www.oculus.com/experiences/rift/1101975213197949/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
