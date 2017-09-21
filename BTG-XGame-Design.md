@@ -1,32 +1,31 @@
-# BTG XGame游戏设计
-
-## XGame游戏定位
+# XGame游戏定位
 硬件：       针对中高端VR头显（价格2000元以上）<br />
 游戏运行环境：Windows10 with a DirectX 11 or DirectX 12 graphics API and Shader Model 5.0 GPU <br />
 发布平台：    SteamVR
 
-## XGame游戏设计
+# XGame游戏设计
 
-### XGame使用场景分析
+## XGame使用场景分析
 目前大部分VR硬件不适合玩家长时间佩戴，所以XGame设计为每天体验一个小时左右即可；<br />
 
 XGame针对的是会自己单独购买VR 设备的游戏玩家，这部分玩家大部分为游戏老玩家，受国外3A游戏大作影响较大，对游戏品质有要求，同时也有购买游戏的付费习惯；<br />
 
 所以XGame的使用场景是：核心付费玩家每天花一小时左右时间在家使用中高端VR硬件体验XGame <br />
 
-### XGame类型
+## XGame类型
 竞技类游戏 <br />
 
 以星际争霸游戏为例，如果两个玩家实力相当，游戏对抗至中后期，时间大概在三十分钟到一小时左右，时间符合XGame定位；<br />
 星际争霸的操作复杂，同时也满足核心玩家需求：通过练习成长。
 
-### XGame体验设计
+## XGame体验设计
 VR沉浸体验 <br />
 星球级别多人联网对抗 <br />
 玩家自定义地图编辑
 
-## 同类型游戏分析
+# 同类型游戏分析
 
+## Steam VR
 ### ASTRONEER
 
 主要特点：玩家自由编辑地形、可以多人合作 <br />
@@ -56,9 +55,12 @@ VR沉浸体验 <br />
 主要特点：真实感画面 <br />
 主要缺点：还在Demo阶段
 
+## PlayStation VR
 ### Dino Frontier
 主要特点：交互充分利用VR手柄 <br />
-主要缺点：不支持多人
+
+### O! My Genesis VR
+主要特点：卡通卖萌 <br />
 
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
@@ -78,6 +80,8 @@ VR沉浸体验 <br />
 [Earth Light](http://www.earthlightvr.com/)
 
 [Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
+
+[O! My Genesis VR](https://store.playstation.com/#!/en-us/games/o-my-genesis-vr/cid=UP5010-CUSA06653_00-USA0000000000000)
 
 [第八期西山居技术沙龙，游戏体验设计，创造情感的魅力](http://mp.weixin.qq.com/s?__biz=MzI1NTU5NDUzMA==&mid=2247484455&idx=1&sn=a02c02dbd40ccf45cc24bb9e4f056aa4&chksm=ea32dd6add45547c8adfa73ba1c2717ba502f8a864f4e7e8621e8c3800cff99e76ff0847d250&mpshare=1&scene=1&srcid=0916YDFzGGMUzLkQoOaeont8#rd)
 
