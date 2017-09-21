@@ -51,7 +51,7 @@ VR沉浸体验 <br />
 主要特点：RTS + FPS <br />
 
 ### AirMech® Command
-主要特点：RTS + RPG
+主要特点：RTS + RPG <br />
 主要缺点：玩家匹配对战
 
 ### Total War: WARHAMMER II
