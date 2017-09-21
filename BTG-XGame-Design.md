@@ -75,6 +75,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
+
 [4X游戏史浅谈：衰亡还是延续？](http://www.g-cores.com/articles/20942)
 
 [为何不让玩家参与游戏设计？](https://www.zhihu.com/question/54084240)
