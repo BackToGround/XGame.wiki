@@ -55,7 +55,7 @@ VR沉浸体验 <br />
 主要缺点：玩家匹配对战
 
 ### Total War: WARHAMMER II
-主要特点：大规模兵团作战、电影叙事
+主要特点：大规模兵团作战、CG叙事
 
 ## PlayStation VR
 ### Dino Frontier
