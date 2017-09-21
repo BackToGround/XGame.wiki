@@ -54,8 +54,8 @@ VR沉浸体验 <br />
 主要特点：RTS + RPG
 主要缺点：玩家匹配对战
 
-### Armor Clash II [RTS]
-主要特点：
+### Total War: WARHAMMER II
+主要特点：大规模作战
 
 ## PlayStation VR
 ### Dino Frontier
