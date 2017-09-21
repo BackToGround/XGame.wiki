@@ -75,6 +75,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[为何不让玩家参与游戏设计？](https://www.zhihu.com/question/54084240)
+
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
 [Space Engineers游戏评测](https://steamcommunity.com/app/244850/reviews/?browsefilter=toprated&snr=1_5_reviews_)
