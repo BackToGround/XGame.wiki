@@ -49,11 +49,9 @@ VR沉浸体验 <br />
 
 ### Out of Ammo
 主要特点：RTS + FPS玩法 <br />
-主要缺点：不支持中文
 
-### Earth Light
-主要特点：真实感画面 <br />
-主要缺点：还在Demo阶段
+### AirMech® Command
+主要特点：RTS + RPG
 
 ## PlayStation VR
 ### Dino Frontier
@@ -96,6 +94,8 @@ VR沉浸体验 <br />
 [Base Blitz](https://www.oculus.com/experiences/rift/1487646731309118/)
 
 [Brass Tactics](https://www.oculus.com/experiences/rift/1101975213197949/)
+
+[AirMech® Command](http://store.steampowered.com/app/364630/AirMech_Command/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
