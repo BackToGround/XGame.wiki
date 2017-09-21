@@ -54,6 +54,9 @@ VR沉浸体验 <br />
 主要特点：RTS + RPG
 主要缺点：玩家匹配对战
 
+### Armor Clash II [RTS]
+主要特点：
+
 ## PlayStation VR
 ### Dino Frontier
 主要特点：交互充分利用VR手柄 <br />
@@ -70,9 +73,6 @@ VR沉浸体验 <br />
 
 ### Brass Tactics
 主要特点：中型深度RTS
-
-### Armor Clash II [RTS]
-主要特点：
 
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
