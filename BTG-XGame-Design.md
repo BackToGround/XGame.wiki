@@ -66,6 +66,9 @@ VR沉浸体验 <br />
 ### Star Trek™: Bridge Crew
 主要特点：多人组队开飞船
 
+### Base Blitz
+主要特点：沙盘型轻度RTS
+
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
@@ -86,6 +89,8 @@ VR沉浸体验 <br />
 [O! My Genesis VR](https://store.playstation.com/#!/en-us/games/o-my-genesis-vr/cid=UP5010-CUSA06653_00-USA0000000000000)
 
 [Star Trek™: Bridge Crew](https://www.oculus.com/experiences/rift/1056843937708939/)
+
+[Base Blitz](https://www.oculus.com/experiences/rift/1487646731309118/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
