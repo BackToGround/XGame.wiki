@@ -48,7 +48,7 @@ VR沉浸体验 <br />
 主要缺点： 前期节奏太慢
 
 ### Out of Ammo
-主要特点：RTS + FPS玩法 <br />
+主要特点：RTS + FPS <br />
 
 ### AirMech® Command
 主要特点：RTS + RPG
