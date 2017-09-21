@@ -75,13 +75,13 @@ VR沉浸体验 <br />
 
 [Out of Ammo游戏评测](https://steamcommunity.com/app/451840/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
-[即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
-
 [Earth Light](http://www.earthlightvr.com/)
 
 [Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
 
 [O! My Genesis VR](https://store.playstation.com/#!/en-us/games/o-my-genesis-vr/cid=UP5010-CUSA06653_00-USA0000000000000)
+
+[即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
 [第八期西山居技术沙龙，游戏体验设计，创造情感的魅力](http://mp.weixin.qq.com/s?__biz=MzI1NTU5NDUzMA==&mid=2247484455&idx=1&sn=a02c02dbd40ccf45cc24bb9e4f056aa4&chksm=ea32dd6add45547c8adfa73ba1c2717ba502f8a864f4e7e8621e8c3800cff99e76ff0847d250&mpshare=1&scene=1&srcid=0916YDFzGGMUzLkQoOaeont8#rd)
 
