@@ -39,4 +39,4 @@ Physically Based Rendering <br />
 
 [Getting Started in VR | Live Training | Unreal Engine](https://www.youtube.com/watch?v=afodIcU_vK4)
 
-[Phonetica | E3 College Game Competition Interview | Unreal Engine](https://www.youtube.com/watch?v=jZtZWS4JNno&list=PLZlv_N0_O1gYufd6k3Qq3Wj2QBC1kdP7R)
+[Best VR Game | Unreal E3 Awards by GamesBeat](https://www.youtube.com/watch?v=_jyNSBZaSNM&list=PLZlv_N0_O1gYufd6k3Qq3Wj2QBC1kdP7R&index=18)
