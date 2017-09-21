@@ -52,6 +52,7 @@ VR沉浸体验 <br />
 
 ### AirMech® Command
 主要特点：RTS + RPG
+主要缺点：玩家匹配对战
 
 ## PlayStation VR
 ### Dino Frontier
@@ -83,7 +84,7 @@ VR沉浸体验 <br />
 
 [Out of Ammo游戏评测](https://steamcommunity.com/app/451840/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
-[Earth Light](http://www.earthlightvr.com/)
+[AirMech® Command游戏评测](https://steamcommunity.com/app/364630/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
 [Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
 
@@ -94,8 +95,6 @@ VR沉浸体验 <br />
 [Base Blitz](https://www.oculus.com/experiences/rift/1487646731309118/)
 
 [Brass Tactics](https://www.oculus.com/experiences/rift/1101975213197949/)
-
-[AirMech® Command](http://store.steampowered.com/app/364630/AirMech_Command/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
