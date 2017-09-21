@@ -71,6 +71,9 @@ VR沉浸体验 <br />
 ### Brass Tactics
 主要特点：中型深度RTS
 
+### Armor Clash II [RTS]
+主要特点：
+
 # 参考链接
 [ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
@@ -85,6 +88,8 @@ VR沉浸体验 <br />
 [Out of Ammo游戏评测](https://steamcommunity.com/app/451840/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
 [AirMech® Command游戏评测](https://steamcommunity.com/app/364630/reviews/?browsefilter=toprated&snr=1_5_reviews_)
+
+[Armor Clash II](https://steamcommunity.com/app/562420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
 
 [Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
 
