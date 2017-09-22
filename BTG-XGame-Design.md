@@ -75,6 +75,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
+
 [Free to Play: The Movie ](https://www.youtube.com/watch?v=UjZYMI1zB9s)
 
 [任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
