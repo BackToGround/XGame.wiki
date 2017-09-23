@@ -44,3 +44,5 @@ Physically Based Rendering <br />
 [Qualcomm & Unity技术开放日](http://www.itdks.com/eventlist/detail/1390)
 
 [Oculus Connect: Integrating the Oculus Rift into Unreal Engine 4](https://www.youtube.com/watch?time_continue=6&v=0oM6Xe7fT-8)
+
+[Uncharted 4's Technical Art Culture](https://www.youtube.com/watch?v=aZJQuHZQakQ&list=PLF8ktr3i-U4C2WCZriGOFMS0cHDag2gKu&index=2)
