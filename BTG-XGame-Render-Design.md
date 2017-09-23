@@ -42,3 +42,5 @@ Physically Based Rendering <br />
 [Best VR Game | Unreal E3 Awards by GamesBeat](https://www.youtube.com/watch?v=_jyNSBZaSNM&list=PLZlv_N0_O1gYufd6k3Qq3Wj2QBC1kdP7R&index=18)
 
 [Qualcomm & Unity技术开放日](http://www.itdks.com/eventlist/detail/1390)
+
+[Oculus Connect: Integrating the Oculus Rift into Unreal Engine 4](https://www.youtube.com/watch?time_continue=6&v=0oM6Xe7fT-8)
