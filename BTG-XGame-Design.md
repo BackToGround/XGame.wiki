@@ -85,39 +85,11 @@ VR沉浸体验 <br />
 
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
 
-[Free to Play: The Movie ](https://www.youtube.com/watch?v=UjZYMI1zB9s)
-
 [任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
 
 [4X游戏史浅谈：衰亡还是延续？](http://www.g-cores.com/articles/20942)
 
 [为何不让玩家参与游戏设计？](https://www.zhihu.com/question/54084240)
-
-[ASTRONEER游戏评测](https://steamcommunity.com/app/361420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
-
-[Space Engineers游戏评测](https://steamcommunity.com/app/244850/reviews/?browsefilter=toprated&snr=1_5_reviews_)
-
-[Kerbal Space Program游戏评测](https://steamcommunity.com/app/220200/reviews/)
-
-[Supreme Commander2游戏评测](http://store.steampowered.com/app/40100/Supreme_Commander_2/)
-
-[Planetary Annihilation: TITANS游戏评测](http://store.steampowered.com/app/386070/Planetary_Annihilation_TITANS/)
-
-[Out of Ammo游戏评测](https://steamcommunity.com/app/451840/reviews/?browsefilter=toprated&snr=1_5_reviews_)
-
-[AirMech® Command游戏评测](https://steamcommunity.com/app/364630/reviews/?browsefilter=toprated&snr=1_5_reviews_)
-
-[Armor Clash II](https://steamcommunity.com/app/562420/reviews/?browsefilter=toprated&snr=1_5_reviews_)
-
-[Dino Frontier](https://store.playstation.com/#!/en-us/games/dino-frontier/cid=UP0125-CUSA09012_00-DINOFRONTIER0000)
-
-[O! My Genesis VR](https://store.playstation.com/#!/en-us/games/o-my-genesis-vr/cid=UP5010-CUSA06653_00-USA0000000000000)
-
-[Star Trek™: Bridge Crew](https://www.oculus.com/experiences/rift/1056843937708939/)
-
-[Base Blitz](https://www.oculus.com/experiences/rift/1487646731309118/)
-
-[Brass Tactics](https://www.oculus.com/experiences/rift/1101975213197949/)
 
 [即时战略游戏发展史](https://zhuanlan.zhihu.com/tigerqiuqiu)
 
