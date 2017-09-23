@@ -79,6 +79,8 @@ VR沉浸体验 <br />
 
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
 
+[做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
+
 [Free to Play: The Movie ](https://www.youtube.com/watch?v=UjZYMI1zB9s)
 
 [任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
@@ -124,7 +126,5 @@ VR沉浸体验 <br />
 [Unite 2013 - Building a new universe in Kerbal Space Program](https://www.youtube.com/watch?v=mXTxQko-JH0)
 
 [ DOTA 2 物品创意工坊  流程指导主页](http://www.dota2.com/workshop/)
-
-[做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
 
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
