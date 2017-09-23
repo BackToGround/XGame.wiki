@@ -125,4 +125,6 @@ VR沉浸体验 <br />
 
 [ DOTA 2 物品创意工坊  流程指导主页](http://www.dota2.com/workshop/)
 
+[做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
