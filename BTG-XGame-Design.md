@@ -94,6 +94,8 @@ VR沉浸体验 <br />
 
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
 
+[中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
+
 [任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
 
 [4X游戏史浅谈：衰亡还是延续？](http://www.g-cores.com/articles/20942)
