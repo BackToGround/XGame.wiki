@@ -84,13 +84,13 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
+
 [体验引擎：游戏设计全景探秘](https://book.douban.com/subject/26323699/)
 
 [游戏设计艺术（第2版）](https://book.douban.com/subject/26791007/)
 
 [《游戏设计的236个技巧》](https://book.douban.com/subject/26653173/)
-
-[【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
 
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
 
