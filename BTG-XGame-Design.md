@@ -90,6 +90,8 @@ VR沉浸体验 <br />
 
 [《游戏设计的236个技巧》](https://book.douban.com/subject/26653173/)
 
+[【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
+
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
 
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
