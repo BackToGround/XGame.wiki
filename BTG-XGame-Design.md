@@ -116,4 +116,6 @@ VR沉浸体验 <br />
 
 [ DOTA 2 物品创意工坊  流程指导主页](http://www.dota2.com/workshop/)
 
+[除了看的技术分享，你还可以这样学习腾讯研发方法](http://www.gameres.com/776915.html)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
