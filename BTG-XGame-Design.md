@@ -120,4 +120,6 @@ VR沉浸体验 <br />
 
 [好评与争议背后的故事 《ICEY》制作人Mark专访](http://gad.qq.com/gamepie/detail/10018)
 
+[想放弃的时候看下这个](https://www.bilibili.com/video/av9628107/?from=search&seid=14293284238644415130)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
