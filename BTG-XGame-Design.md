@@ -94,6 +94,8 @@ VR沉浸体验 <br />
 
 [陈星汉：心流理论在游戏中的应用——Flow in Games](http://beaconguide.me/%E3%80%90%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%E3%80%91%E9%99%88%E6%98%9F%E6%B1%89%EF%BC%9A%E5%BF%83%E6%B5%81%E7%90%86%E8%AE%BA%E5%9C%A8%E6%B8%B8%E6%88%8F%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/)
 
+[游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
+
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
 
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
