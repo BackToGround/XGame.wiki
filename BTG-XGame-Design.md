@@ -86,7 +86,7 @@ VR沉浸体验 <br />
 # 参考链接
 [游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
 
-[游戏核心玩法设计指南](http://www.jianshu.com/p/8088bc52f4f2)
+[游戏设计笔记开篇文](http://www.jianshu.com/p/5e447998c8f5)
 
 [【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
 
