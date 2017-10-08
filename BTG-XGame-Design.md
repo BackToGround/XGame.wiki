@@ -84,6 +84,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[游戏的人》第十七话：河洛工作室访谈](https://www.bilibili.com/video/av3228876/)
+
 [《游戏的人》第七期 台湾游戏业](https://www.youtube.com/watch?v=l-CciqfDqxw&list=PLPreL_74nAEhGNUkLn6EoJ4i2kuBmQa17&index=14)
 
 [游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
