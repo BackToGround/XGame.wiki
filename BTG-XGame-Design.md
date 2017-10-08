@@ -98,6 +98,8 @@ VR沉浸体验 <br />
 
 [游戏设计笔记开篇文](http://www.jianshu.com/p/5e447998c8f5)
 
+[《游戏的人》第七期 台湾游戏业](https://www.youtube.com/watch?v=l-CciqfDqxw&list=PLPreL_74nAEhGNUkLn6EoJ4i2kuBmQa17&index=14)
+
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
 
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
