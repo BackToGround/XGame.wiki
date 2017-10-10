@@ -84,15 +84,15 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
-[如何在7天内快速完成游戏原型设计](http://gamerboom.com/archives/36743)
-
-[游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
-
 [体验引擎：游戏设计全景探秘](https://book.douban.com/subject/26323699/)
 
 [游戏设计艺术（第2版）](https://book.douban.com/subject/26791007/)
 
 [《游戏设计的236个技巧》](https://book.douban.com/subject/26653173/)
+
+[如何在7天内快速完成游戏原型设计](http://gamerboom.com/archives/36743)
+
+[游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
 
 [陈星汉：心流理论在游戏中的应用——Flow in Games](http://beaconguide.me/%E3%80%90%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%E3%80%91%E9%99%88%E6%98%9F%E6%B1%89%EF%BC%9A%E5%BF%83%E6%B5%81%E7%90%86%E8%AE%BA%E5%9C%A8%E6%B8%B8%E6%88%8F%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/)
 
