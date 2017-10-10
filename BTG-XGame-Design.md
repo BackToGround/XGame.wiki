@@ -120,8 +120,6 @@ VR沉浸体验 <br />
 
 [除了看的技术分享，你还可以这样学习腾讯研发方法](http://www.gameres.com/776915.html)
 
-[好评与争议背后的故事 《ICEY》制作人Mark专访](http://gad.qq.com/gamepie/detail/10018)
-
 [想放弃的时候看下这个](https://www.bilibili.com/video/av9628107/?from=search&seid=14293284238644415130)
 
 [游戏的人》第十七话：河洛工作室访谈](https://www.bilibili.com/video/av3228876/)
@@ -131,6 +129,8 @@ VR沉浸体验 <br />
 [【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
 
 [带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
+
+[好评与争议背后的故事 《ICEY》制作人Mark专访](http://gad.qq.com/gamepie/detail/10018)
 
 [中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
 
