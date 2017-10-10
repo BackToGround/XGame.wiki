@@ -88,8 +88,6 @@ VR沉浸体验 <br />
 
 [游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
 
-[【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
-
 [体验引擎：游戏设计全景探秘](https://book.douban.com/subject/26323699/)
 
 [游戏设计艺术（第2版）](https://book.douban.com/subject/26791007/)
@@ -100,11 +98,7 @@ VR沉浸体验 <br />
 
 [游戏设计笔记开篇文](http://www.jianshu.com/p/5e447998c8f5)
 
-[带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
-
 [做独立游戏就像组乐队（译）](https://zhuanlan.zhihu.com/p/26151057)
-
-[中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
 
 [任天堂模式的秘密：为什么中国没人投资3A游戏？](https://zhuanlan.zhihu.com/p/21389337)
 
@@ -133,5 +127,11 @@ VR沉浸体验 <br />
 [游戏的人》第十七话：河洛工作室访谈](https://www.bilibili.com/video/av3228876/)
 
 [《游戏的人》第七期 台湾游戏业](https://www.youtube.com/watch?v=l-CciqfDqxw&list=PLPreL_74nAEhGNUkLn6EoJ4i2kuBmQa17&index=14)
+
+[【独立游戏大电影】2012 ](https://www.bilibili.com/video/av13112651/?from=search&seid=1597527968280546053)
+
+[带你走近EVO：游戏界的天下第一武道会](https://zhuanlan.zhihu.com/p/28205376)
+
+[中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
 
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
