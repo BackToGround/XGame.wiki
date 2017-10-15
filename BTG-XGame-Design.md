@@ -134,4 +134,6 @@ VR沉浸体验 <br />
 
 [中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
 
+[ 单隽的困惑 中国独立游戏人](https://zhuanlan.zhihu.com/p/20262129)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
