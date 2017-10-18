@@ -11,6 +11,8 @@
 
 [THE 25 BIGGEST INNOVATIONS IN GENRE STORYTELLING](http://www.syfy.com/syfywire/the-25-biggest-innovations-in-genre-storytelling?utm_content=buffer87513&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
+[从游戏到实时电影](https://connect.unity.com/p/jiang-yi-bing-cong-you-xi-dao-shi-shi-dian-ying-ppt?utm_campaign=connect_china_acquisition_Connect_promo_cn_1_201710&utm_content=2017-10-China-Connect-Newsletter-All_1&utm_medium=email&utm_source=Eloqua&elqTrackId=2d415dc21aab49abb4e97cdf43e4b25a&elq=c00ff8cb6ef94499b86afd314191d2f1&elqaid=8008&elqat=1&elqCampaignId=3877)
+
 ## Out of game
 http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
 
