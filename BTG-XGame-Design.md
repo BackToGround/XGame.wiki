@@ -136,6 +136,8 @@ VR沉浸体验 <br />
 
 [中国独立游戏大电影（indiePlay特别篇）](http://www.bilibili.com/video/av5618359/)
 
+[白金工作室的颠沛十年](https://zhuanlan.zhihu.com/p/25512543)
+
 [大作雄心 全纬度解析《黑盾》](http://gad.qq.com/lundao/detail/10000123?sessionUserType=BFT.PARAMS.239076.TASKID&ADUIN=714038251&ADSESSION=1508134564&ADTAG=CLIENT.QQ.5533_.0&ADPUBNO=26719)
 
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
