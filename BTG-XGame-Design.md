@@ -140,6 +140,8 @@ VR沉浸体验 <br />
 
 [白金工作室的颠沛十年](https://zhuanlan.zhihu.com/p/25512543)
 
+[《游戏制作工具箱》](https://zhuanlan.zhihu.com/p/27677639)
+
 [Lonely Mountains: Downhill](https://www.kickstarter.com/projects/1617633064/lonely-mountains-downhill?&utm_source=facebook&utm_campaign=kslaunch&utm_content=trailerVideo)
 
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
