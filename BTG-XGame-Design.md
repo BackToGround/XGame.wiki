@@ -90,6 +90,8 @@ VR沉浸体验 <br />
 
 [《游戏设计的236个技巧》](https://book.douban.com/subject/26653173/)
 
+[中国电竞幕后史](https://book.douban.com/subject/26657403/)
+
 [如何在7天内快速完成游戏原型设计](http://gamerboom.com/archives/36743)
 
 [游戏内容杂谈](https://zhuanlan.zhihu.com/p/21486604)
