@@ -146,4 +146,6 @@ VR沉浸体验 <br />
 
 [Lonely Mountains: Downhill](https://www.kickstarter.com/projects/1617633064/lonely-mountains-downhill?&utm_source=facebook&utm_campaign=kslaunch&utm_content=trailerVideo)
 
+[IndieACE](https://zhuanlan.zhihu.com/indieace)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
