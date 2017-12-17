@@ -84,6 +84,10 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[设计心理学](https://book.douban.com/subject/26742341/)
+
+[免费游戏盈利之道](https://book.douban.com/subject/26288122/)
+
 [体验引擎：游戏设计全景探秘](https://book.douban.com/subject/26323699/)
 
 [游戏设计艺术（第2版）](https://book.douban.com/subject/26791007/)
