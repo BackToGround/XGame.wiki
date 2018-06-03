@@ -152,4 +152,6 @@ VR沉浸体验 <br />
 
 [IndieACE](https://zhuanlan.zhihu.com/indieace)
 
+[洛克人初代企劃 A.K訪談翻譯](https://www.ptt.cc/bbs/Rockman/M.1430643566.A.9D4.html)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
