@@ -106,3 +106,8 @@
 [NVScene 2015 Session: How to Create Content with Signed Distance Functions (Johann Korndorfer)](https://www.youtube.com/watch?v=s8nFqwOho-s&list=FLXjcnMS6vU193V4hb1gzksA&index=2)
 
 [UnityRaymarchingCollision](https://github.com/hecomi/UnityRaymarchingCollision)
+
+# Cinematic Render
+[INTRODUCTION TO OCTANERENDER FOR UNITY](https://unity.otoy.com/guides/overview/)
+
+[Unity 3D Game Kit](https://unity3d.com/cn/learn/tutorials/s/3d-game-kit)
