@@ -113,3 +113,5 @@
 [INTRODUCTION TO OCTANERENDER FOR UNITY](https://unity.otoy.com/guides/overview/)
 
 [Unity 3D Game Kit](https://unity3d.com/cn/learn/tutorials/s/3d-game-kit)
+
+[UNIGINE 2.7: New Voxel GI Solution, Synthetic Terrain Generation, Improved Assets System, Refactored Properties, More Dynamic Environment](https://developer.unigine.com/ch/devlog/20180426-unigine-2.7)
