@@ -120,4 +120,4 @@
 [Aura - Volumetric Lighting for Unity](https://developer.unigine.com/ch/)
 
 # New Unity Feature
-[Getting Started with the New Unity* Entity Component, C# Job System, and Burst Compiler](connect.unity.com/p)
+[Getting Started with the New Unity* Entity Component, C# Job System, and Burst Compiler](https://software.intel.com/en-us/articles/getting-started-with-the-new-unity-entity-component-c-job-system-and-burst-compiler)
