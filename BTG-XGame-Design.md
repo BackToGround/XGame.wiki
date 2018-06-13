@@ -84,6 +84,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[写给大家看的设计书](https://www.zhihu.com/pub/reader/119563229)
+
 [设计心理学](https://book.douban.com/subject/26742341/)
 
 [免费游戏盈利之道](https://book.douban.com/subject/26288122/)
