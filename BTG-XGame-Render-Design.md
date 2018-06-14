@@ -51,4 +51,6 @@ Physically Based Rendering <br />
 
 [SIGGRAPH2016](http://advances.realtimerendering.com/s2016/)
 
+[Adrian Couueges](http://www.adriancourreges.com/)
+
 [ReShade](https://reshade.me/)
