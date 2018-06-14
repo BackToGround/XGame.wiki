@@ -3,7 +3,5 @@
 
 [DeviantArt](https://www.deviantart.com/)
 
-[Adrian Couueges](http://www.adriancourreges.com/)
-
 # 视频收集
 [《镇魔曲》影视后期合成大师课](https://www.bilibili.com/video/av10383286)
