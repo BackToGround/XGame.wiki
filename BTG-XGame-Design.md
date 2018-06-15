@@ -158,4 +158,6 @@ VR沉浸体验 <br />
 
 [《旅行青蛙》小规模开发的匠心独运](http://forum.china.unity3d.com/thread-32258-1-2.html)
 
+[3D游戏的先行者 《古惑狼》是如何诞生的](http://www.gamersky.com/zl/column/201707/927733.shtml)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
