@@ -160,4 +160,6 @@ VR沉浸体验 <br />
 
 [3D游戏的先行者 《古惑狼》是如何诞生的](http://www.gamersky.com/zl/column/201707/927733.shtml)
 
+[愿真正热爱游戏的开发者，都能等到自己项目开花结果的那一天](https://zhuanlan.zhihu.com/p/27389506)
+
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
