@@ -35,6 +35,8 @@
 
 [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://www.youtube.com/watch?v=mQ2KTRn4BMI)
 
+[True Impostors](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch21.html)
+
 # Native Plugin
 [[OUUG] - Karman Interactive - Native Plugins In Unity](https://www.youtube.com/watch?v=KDBeQY9-TIE)
 
