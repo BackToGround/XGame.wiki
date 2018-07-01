@@ -32,6 +32,10 @@ VR沉浸体验 <br />
 剧情模式 <br />
 环境挑战
 
+# 参考游戏
+### Human: Fall Flat
+主要特点：抽象派物理引擎效果
+
 # 同类型游戏分析
 
 ## Steam VR
@@ -82,9 +86,6 @@ VR沉浸体验 <br />
 
 ### Brass Tactics
 主要特点：中型深度RTS
-
-### Human: Fall Flat
-主要特点：抽象派物理引擎效果
 
 # 参考链接
 [Santa Monica Studio God of War Art Blast](https://magazine.artstation.com/2018/06/santa-monica-studio-god-war-art-blast-environment/)
