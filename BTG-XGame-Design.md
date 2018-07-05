@@ -88,6 +88,8 @@ VR沉浸体验 <br />
 主要特点：中型深度RTS
 
 # 参考链接
+[寻找《高尔夫》](https://web.archive.org/web/20170921000256/http://www.chuapp.com/article/284231.html)
+
 [Santa Monica Studio God of War Art Blast](https://magazine.artstation.com/2018/06/santa-monica-studio-god-war-art-blast-environment/)
 
 [写给大家看的设计书](https://www.zhihu.com/pub/reader/119563229)
