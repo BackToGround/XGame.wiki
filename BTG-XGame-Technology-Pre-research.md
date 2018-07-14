@@ -42,6 +42,8 @@
 
 [M2H UnityGameDevelopment](http://www.m2h.nl/unity/)
 
+[Unity Products:Amplify Impostors/Manual](http://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_Impostors/Manual)
+
 # Native Plugin
 [[OUUG] - Karman Interactive - Native Plugins In Unity](https://www.youtube.com/watch?v=KDBeQY9-TIE)
 
