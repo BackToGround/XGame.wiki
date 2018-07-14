@@ -38,9 +38,9 @@
 
 [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://www.youtube.com/watch?v=mQ2KTRn4BMI)
 
-[True Impostors](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch21.html)
-
 [M2H UnityGameDevelopment](http://www.m2h.nl/unity/)
+
+[True Impostors](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch21.html)
 
 [Octahedral Impostors](http://shaderbits.com/blog/octahedral-impostors/)
 
