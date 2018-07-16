@@ -2,7 +2,7 @@
 [RadeonProRender-Baikal](https://github.com/GPUOpen-LibrariesAndSDKs/RadeonProRender-Baikal)
 
 # Audio
-https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/
+[Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Art Audio Learn
 [An impromptu visit from Mr Barry Morgan in Pitt Street!](https://www.youtube.com/watch?v=NoBlQyTkJXA&list=PLG4DzjUqDXUq10QaXjpt1oGA1LCWGJzBx&index=10)
