@@ -1,3 +1,6 @@
+Others Dev BLog
+[Tasharen Entertainment](http://www.tasharen.com/forum/index.php?board=15.0)
+
 # Renderer
 [RadeonProRender-Baikal](https://github.com/GPUOpen-LibrariesAndSDKs/RadeonProRender-Baikal)
 
