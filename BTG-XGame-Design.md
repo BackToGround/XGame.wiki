@@ -36,6 +36,9 @@ VR沉浸体验 <br />
 ### Human: Fall Flat
 主要特点：抽象派物理引擎效果
 
+### Project 5: Sightseer
+主要特点：给NGUI作者打Call
+
 # 同类型游戏分析
 
 ## Steam VR
