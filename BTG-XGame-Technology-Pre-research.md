@@ -7,6 +7,8 @@
 # Asset Pipeline
 [Modular Concepts for Game and Virtual Reality Assets](https://software.intel.com/en-us/articles/modular-concepts-for-game-and-virtual-reality-assets)
 
+[Disney Animation Data Sets](https://blog.yiningkarlli.com/2018/07/disney-animation-datasets.html)
+
 # Art Audio Learn
 [An impromptu visit from Mr Barry Morgan in Pitt Street!](https://www.youtube.com/watch?v=NoBlQyTkJXA&list=PLG4DzjUqDXUq10QaXjpt1oGA1LCWGJzBx&index=10)
 
