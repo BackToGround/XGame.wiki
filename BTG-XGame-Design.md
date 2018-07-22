@@ -32,6 +32,9 @@ VR沉浸体验 <br />
 剧情模式 <br />
 环境挑战
 
+### 引导设计
+[Heraclos](https://heraclosgame.com/)
+
 # 参考游戏
 ### Human: Fall Flat
 主要特点：抽象派物理引擎效果
