@@ -10,6 +10,8 @@ Wiki
 
 
 # 参考链接
+[何苦做游戏](https://sns.npc6.com/cms/c-122/comid-0#commentdetail-0)
+
 [代码大全（第2版）](https://book.douban.com/subject/1477390/)
 
 [游戏开发随笔  聊聊游戏开发中的那些事，关于客户端技术和项目管理…](https://zhuanlan.zhihu.com/gu-yu)
