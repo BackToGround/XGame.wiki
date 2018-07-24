@@ -28,6 +28,8 @@
 [FOLI (there is no movement without rhythm) original version by Thomas Roebers and Floris Leeuwenberg](https://www.youtube.com/watch?v=lVPLIuBy9CY)
 
 # Art Color  learn
+[8bit Game Art](http://markferrari.com/art/8bit-game-art/)
+
 [understanding-colors](https://www.blenderguru.com/tutorials/understanding-colors)
 
 [Three point lighting](http://www.mediacollege.com/lighting/three-point/)
