@@ -45,6 +45,8 @@
 [Zhu Feng 概念设计 Design for Science Fiction](https://soundoer.com/2017/07/15/zhu-feng-design-cinema-design-for-science-fiction/)
 
 # Optimize
+[Circuit VR: A post-mortem in a Lilliputian world](https://community.arm.com/graphics/b/blog/posts/circuit-vr-a-post-mortem-in-a-lilliputian-world)
+
 [GPU Performance for Game Artists](http://fragmentbuffer.com/gpu-performance-for-game-artists/)
 
 [GPU Processing Budget Approach to Game Development](https://community.arm.com/graphics/b/blog/posts/gpu-processing-budget-approach-to-game-development?utm_source=Social&utm_medium=organic&utm_campaign=mpg)
