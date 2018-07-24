@@ -2,7 +2,7 @@
 [Tasharen Entertainment](http://www.tasharen.com/forum/index.php?board=15.0)
 
 # Renderer
-[8-Bit Graphic](http://www.effectgames.com/demos/worlds/)
+[8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
 
 [RadeonProRender-Baikal](https://github.com/GPUOpen-LibrariesAndSDKs/RadeonProRender-Baikal)
 
