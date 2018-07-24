@@ -2,6 +2,8 @@
 [Tasharen Entertainment](http://www.tasharen.com/forum/index.php?board=15.0)
 
 # Renderer
+[8-Bit Graphic](http://www.effectgames.com/demos/worlds/)
+
 [RadeonProRender-Baikal](https://github.com/GPUOpen-LibrariesAndSDKs/RadeonProRender-Baikal)
 
 [Corona Renderer](https://corona-renderer.com/blog/)
