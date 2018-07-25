@@ -11,6 +11,8 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
+[Lighting Technology of "The Last Of Us"](https://github.com/knarkowicz/ConeSphereOcclusionLUT)
+
 [8-Bit Graphic Time of Day Demo](http://www.effectgames.com/demos/worlds/)
 
 [The Lab Renderer Available Now for Unity 5.4](https://steamcommunity.com/games/250820/announcements/detail/604985915045842668)
