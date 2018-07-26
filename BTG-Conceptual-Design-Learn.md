@@ -11,6 +11,8 @@
 
 [Krzysztof Narkowicz (Engine / Graphics Programmer)](https://knarkowicz.wordpress.com/)
 
+[Tasharen Entertainment](http://www.tasharen.com/forum/index.php?board=15.0)
+
 # 视频收集
 [黑桐谷歌【底特律 变人】01](https://www.bilibili.com/video/av24128548)
 
