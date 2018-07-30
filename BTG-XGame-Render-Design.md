@@ -11,6 +11,8 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
+[The Lighting technology of detroit become human](https://onedrive.live.com/view.aspx?resid=2D3772AA1DA2974D!704&ithint=file%2cpptx&app=PowerPoint&authkey=!AJ-EXaULlG4k6-0)
+
 [Krzysztof Narkowicz Engine / Graphics Programmer](https://knarkowicz.wordpress.com/)
 
 [8-Bit Graphic Time of Day Demo](http://www.effectgames.com/demos/worlds/)
