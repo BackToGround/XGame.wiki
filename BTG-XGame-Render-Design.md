@@ -11,7 +11,7 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
-[Lighting Technology of "The Last Of Us"](https://github.com/knarkowicz/ConeSphereOcclusionLUT)
+[Krzysztof Narkowicz Engine / Graphics Programmer](https://knarkowicz.wordpress.com/)
 
 [8-Bit Graphic Time of Day Demo](http://www.effectgames.com/demos/worlds/)
 
