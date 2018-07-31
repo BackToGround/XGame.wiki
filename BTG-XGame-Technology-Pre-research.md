@@ -1,3 +1,6 @@
+# Animation
+[Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview04en.html)
+
 # Unreal Engine Learn
 [Unreal Engine by Epic Games: Lighting and Rendering](https://www.youtube.com/watch?v=qu3NfoXNZG4)
 
