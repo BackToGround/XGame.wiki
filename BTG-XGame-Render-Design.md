@@ -11,7 +11,7 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
-[playcanvas/engine](https://github.com/playcanvas/engine)
+[playcanvas engine](https://github.com/playcanvas/engine)
 
 [The Lighting technology of detroit become human](https://onedrive.live.com/view.aspx?resid=2D3772AA1DA2974D!704&ithint=file%2cpptx&app=PowerPoint&authkey=!AJ-EXaULlG4k6-0)
 
