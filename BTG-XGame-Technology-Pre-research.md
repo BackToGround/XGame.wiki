@@ -7,6 +7,8 @@
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
 # Unreal Engine Learn
+[Unreal Engine 官方资源](https://www.unrealengine.com/zh-CN/resources)
+
 [Unreal Engine by Epic Games: Lighting and Rendering](https://www.youtube.com/watch?v=qu3NfoXNZG4)
 
 [Lighting Workflow](https://ue4arch.com/tutorials/ue4archs-unreal-engine-4-lighting-workflow-part-1/)
