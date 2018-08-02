@@ -10,6 +10,8 @@ Wiki
 
 
 # 参考链接
+[Fortnite预告片（为快速工作流创建实时开发流程）](https://cdn2.unrealengine.com/Unreal+Engine%2FEGC%2F%28CHS%29Fortnite-Trailer-Developing-a-real-time-pipeline-for-a-faster-workflow-dc2016593b1a879342feb037c7a0f6162dea4867.pdf)
+
 [何苦做游戏](https://sns.npc6.com/cms/c-122/comid-0#commentdetail-0)
 
 [代码大全（第2版）](https://book.douban.com/subject/1477390/)
