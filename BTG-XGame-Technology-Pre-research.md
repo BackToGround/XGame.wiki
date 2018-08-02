@@ -1,3 +1,6 @@
+# Basics
+[Learn to Create Games](http://learntocreategames.com/solve_you_linear_algebra_headaches_with_unity/)
+
 # Animation
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
