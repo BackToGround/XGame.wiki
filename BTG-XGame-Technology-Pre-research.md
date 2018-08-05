@@ -22,6 +22,8 @@
 
 [Unite Berlin 2018 - Going for Speed Maximizing Performance on Oculus Go](https://www.youtube.com/watch?v=BQyZ9yYWT18&index=10&list=PLX2vGYjWbI0REDH4GGjgyl5xzLaBE2a5T)
 
+[Unite Berlin 2018 - Shadowgun Legends: Packing Triple A Graphics Into a Mobile Package](https://www.youtube.com/watch?v=o808hcH3zEc&list=PLX2vGYjWbI0REDH4GGjgyl5xzLaBE2a5T&index=2)
+
 # Renderer
 [8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
 
