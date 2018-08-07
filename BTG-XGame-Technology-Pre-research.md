@@ -21,6 +21,8 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
+[Unity 2018.2 Release Note](https://blogs.unity3d.com/cn/2018/07/10/2018-2-is-now-available/)
+
 [Getting Started with the New Unity* Entity Component, C# Job System, and Burst Compiler](https://software.intel.com/en-us/articles/getting-started-with-the-new-unity-entity-component-c-job-system-and-burst-compiler)
 
 [Unite Berlin 2018 - Going for Speed Maximizing Performance on Oculus Go](https://www.youtube.com/watch?v=BQyZ9yYWT18&index=10&list=PLX2vGYjWbI0REDH4GGjgyl5xzLaBE2a5T)
