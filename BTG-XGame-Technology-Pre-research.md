@@ -42,6 +42,8 @@
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Asset Pipeline
+[VRoid Studio](https://vroid.pixiv.net/download.html)
+
 [Modular Concepts for Game and Virtual Reality Assets](https://software.intel.com/en-us/articles/modular-concepts-for-game-and-virtual-reality-assets)
 
 [Disney Animation Data Sets](https://blog.yiningkarlli.com/2018/07/disney-animation-datasets.html)
