@@ -5,6 +5,9 @@
 
 [RTS Tutorial](http://stormtek.geek.nz/rts_tutorial/part1.php)
 
+# Practice
+[Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
+
 # Programme Architecture Design
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
