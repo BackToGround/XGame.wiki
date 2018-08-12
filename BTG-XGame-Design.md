@@ -38,63 +38,6 @@ VR沉浸体验 <br />
 # 参考游戏
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
-### Human: Fall Flat
-主要特点：抽象派物理引擎效果
-
-### Project 5: Sightseer
-主要特点：给NGUI作者打Call
-
-# 同类型游戏分析
-
-## Steam VR
-### ASTRONEER
-
-主要特点：玩家自由编辑地形、可以多人合作 <br />
-主要缺点：玩家探索星球欲望不足，游戏可体验时长太短，
-
-### Space Engineers
-主要特点：玩家自定义飞船，物理引擎效果好，系统丰富  <br />
-主要缺点：优化不足
-
-### Kerbal Space Program
-主要特点：模拟真实太空、丰富模块给玩家自定义、支持MOD、 <br />
-主要缺点：画质太差
-
-### Supreme Commander2
-主要特点： 大规模作战，大兵团作战 <br />
-主要缺点： 策略性不足、缺乏玩家自定义内容
-
-### Planetary Annihilation: TITANS
-主要特点： 星球级对抗     <br />
-主要缺点： 前期节奏太慢
-
-### Out of Ammo
-主要特点：RTS + FPS <br />
-
-### AirMech® Command
-主要特点：RTS + RPG <br />
-主要缺点：玩家匹配对战
-
-### Total War: WARHAMMER II
-主要特点：大规模兵团作战、CG叙事
-
-## PlayStation VR
-### Dino Frontier
-主要特点：交互充分利用VR手柄 <br />
-
-### O! My Genesis VR
-主要特点：卡通卖萌 <br />
-
-## Oculus VR
-### Star Trek™: Bridge Crew
-主要特点：多人组队开飞船
-
-### Base Blitz
-主要特点：沙盘型轻度RTS
-
-### Brass Tactics
-主要特点：中型深度RTS
-
 # 参考链接
 [寻找《高尔夫》](https://web.archive.org/web/20170921000256/http://www.chuapp.com/article/284231.html)
 
