@@ -35,6 +35,7 @@
 
 [Unite Berlin 2018 - Shadowgun Legends: Packing Triple A Graphics Into a Mobile Package](https://www.youtube.com/watch?v=o808hcH3zEc&list=PLX2vGYjWbI0REDH4GGjgyl5xzLaBE2a5T&index=2)
 
+[Unite Berlin 2018 - Getting Started with the Lightweight Rendering Pipeline](https://www.youtube.com/watch?v=0KA1PszNtZw&list=PLX2vGYjWbI0SomUGbGbcqTmFnkrz14lpv)
 # Renderer
 [8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
 
