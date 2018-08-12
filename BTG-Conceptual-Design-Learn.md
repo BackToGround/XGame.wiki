@@ -21,6 +21,7 @@
 
 [Union Assets](https://unionassets.com/blog)
 
+[Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
 # 视频收集
 [黑桐谷歌【底特律 变人】01](https://www.bilibili.com/video/av24128548)
 
