@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
+
 [寻找《高尔夫》](https://web.archive.org/web/20170921000256/http://www.chuapp.com/article/284231.html)
 
 [Santa Monica Studio God of War Art Blast](https://magazine.artstation.com/2018/06/santa-monica-studio-god-war-art-blast-environment/)
@@ -122,5 +124,3 @@ VR沉浸体验 <br />
 [愿真正热爱游戏的开发者，都能等到自己项目开花结果的那一天](https://zhuanlan.zhihu.com/p/27389506)
 
 [高瞰的游戏制作历程：“去月球”之前，“寻找天堂”之后](https://www.g-cores.com/radios/98497)
-
-[梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
