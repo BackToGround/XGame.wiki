@@ -32,7 +32,7 @@ VR沉浸体验 <br />
 剧情模式 <br />
 环境挑战
 
-### 参考引导设计
+# 参考引导设计
 [Heraclos](https://heraclosgame.com/)
 
 # 参考游戏
