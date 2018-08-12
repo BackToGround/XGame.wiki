@@ -23,6 +23,8 @@
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
 # 视频收集
+[《天涯明月刀》研发和运营历程分享](http://gameinstitute.qq.com/course/detail/10032)
+
 [黑桐谷歌【底特律 变人】01](https://www.bilibili.com/video/av24128548)
 
 [【E3 2018】任天堂直面会全程（中文解说）](https://www.bilibili.com/video/av24784623)
