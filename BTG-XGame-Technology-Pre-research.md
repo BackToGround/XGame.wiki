@@ -83,6 +83,8 @@
 [Zhu Feng 概念设计 Design for Science Fiction](https://soundoer.com/2017/07/15/zhu-feng-design-cinema-design-for-science-fiction/)
 
 # Optimize
+[Understand how cpu and gpu work together](https://blogs.msdn.microsoft.com/shawnhar/2008/03/31/an-elf-in-a-box/)
+
 [Circuit VR: A post-mortem in a Lilliputian world](https://community.arm.com/graphics/b/blog/posts/circuit-vr-a-post-mortem-in-a-lilliputian-world)
 
 [GPU Performance for Game Artists](http://fragmentbuffer.com/gpu-performance-for-game-artists/)
