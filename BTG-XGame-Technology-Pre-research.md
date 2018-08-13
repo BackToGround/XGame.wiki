@@ -55,6 +55,7 @@
 
 [Disney Animation Data Sets](https://blog.yiningkarlli.com/2018/07/disney-animation-datasets.html)
 
+[Crunch texture compression library](https://blogs.unity3d.com/cn/2017/11/15/updated-crunch-texture-compression-library/)
 # Art Audio Learn
 [An impromptu visit from Mr Barry Morgan in Pitt Street!](https://www.youtube.com/watch?v=NoBlQyTkJXA&list=PLG4DzjUqDXUq10QaXjpt1oGA1LCWGJzBx&index=10)
 
