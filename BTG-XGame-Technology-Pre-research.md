@@ -6,6 +6,9 @@
 [RTS Tutorial](http://stormtek.geek.nz/rts_tutorial/part1.php)
 
 [Understand how cpu and gpu work together](https://blogs.msdn.microsoft.com/shawnhar/2008/03/31/an-elf-in-a-box/)
+
+[Optimizing graphics rendering in Unity games](https://unity3d.com/cn/learn/tutorials/temas/performance-optimization/optimizing-graphics-rendering-unity-games)
+
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
