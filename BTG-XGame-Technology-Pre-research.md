@@ -43,7 +43,7 @@
 
 [Unite Berlin 2018 - Getting Started with the Lightweight Rendering Pipeline](https://www.youtube.com/watch?v=0KA1PszNtZw&list=PLX2vGYjWbI0SomUGbGbcqTmFnkrz14lpv)
 
-[THE MAGIC OF MATERIAL PROPERTY BLOCKS](https://thomasmountainborn.com/2016/05/25/materialpropertyblocks/)
+[Learn how to use MaterialPropertyBlocks and [PerRendererData] for great performance gains!](https://forum.unity.com/threads/learn-how-to-use-materialpropertyblocks-and-perrendererdata-for-great-performance-gains.406638/)
 # Renderer
 [8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
 
