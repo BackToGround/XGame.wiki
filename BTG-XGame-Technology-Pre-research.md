@@ -44,6 +44,8 @@
 [Unite Berlin 2018 - Getting Started with the Lightweight Rendering Pipeline](https://www.youtube.com/watch?v=0KA1PszNtZw&list=PLX2vGYjWbI0SomUGbGbcqTmFnkrz14lpv)
 
 [Learn how to use MaterialPropertyBlocks and [PerRendererData] for great performance gains!](https://forum.unity.com/threads/learn-how-to-use-materialpropertyblocks-and-perrendererdata-for-great-performance-gains.406638/)
+
+[Updated Crunch texture compression library](https://blogs.unity3d.com/cn/2017/11/15/updated-crunch-texture-compression-library/)
 # Renderer
 [8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
 
