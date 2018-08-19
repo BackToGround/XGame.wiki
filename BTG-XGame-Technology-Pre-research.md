@@ -7,8 +7,6 @@
 
 [Understand how cpu and gpu work together](https://blogs.msdn.microsoft.com/shawnhar/2008/03/31/an-elf-in-a-box/)
 
-[Optimizing graphics rendering in Unity games](https://unity3d.com/cn/learn/tutorials/temas/performance-optimization/optimizing-graphics-rendering-unity-games)
-
 [Basics Knowledge On Web](http://www.songho.ca/index.html)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
@@ -35,6 +33,8 @@
 
 # Unity Engine Learn
 [Become a Speed Demon: Being faster at everything you do in Unity](https://gumroad.com/d/5325f7b682e2add703e34c21203ec272)
+
+[Optimizing graphics rendering in Unity games](https://unity3d.com/cn/learn/tutorials/temas/performance-optimization/optimizing-graphics-rendering-unity-games)
 
 [Unity 2018.2 Release Note](https://blogs.unity3d.com/cn/2018/07/10/2018-2-is-now-available/)
 
