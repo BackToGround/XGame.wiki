@@ -3,8 +3,6 @@
 
 [Learn to Create Games](http://learntocreategames.com/solve_you_linear_algebra_headaches_with_unity/)
 
-[RTS Tutorial](http://stormtek.geek.nz/rts_tutorial/part1.php)
-
 [Understand how cpu and gpu work together](https://blogs.msdn.microsoft.com/shawnhar/2008/03/31/an-elf-in-a-box/)
 
 [Basics Knowledge On Web](http://www.songho.ca/index.html)
