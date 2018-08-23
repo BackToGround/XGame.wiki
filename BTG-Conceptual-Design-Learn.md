@@ -1,4 +1,6 @@
 # 博客收集
+[Anti-Grain Geometry](http://antigrain.com/doc/introduction/introduction.agdoc.html)
+
 [一个人设计学院](https://onemanshowdesigninstitute.blogspot.com/search/label/1%20%E8%A8%AD%E8%A8%88%E5%B8%AB%E7%9A%84%E5%90%84%E7%A8%AE%E6%A2%9D%E4%BB%B6)
 
 [DeviantArt](https://www.deviantart.com/)
@@ -24,8 +26,6 @@
 [RTS Tutorial](http://stormtek.geek.nz/rts_tutorial/part1.php)
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
-
-[Anti-Grain Geometry](http://antigrain.com/research/index.html)
 # 视频收集
 [GAMES-Webinar 报告](http://v.qq.com/vplus/87e85740e603f52f3becd2356a3493c4/foldervideos/j4q000701bjlwu0)
 
