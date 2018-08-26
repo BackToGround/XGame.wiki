@@ -201,3 +201,6 @@
 
 # Volumetric Lighting
 [Aura - Volumetric Lighting for Unity](https://developer.unigine.com/ch/)
+
+# AI
+[Creative AI: On the Democratisation & Escalation of Creativity](https://medium.com/@creativeai/creativeai-9d4b2346faf3)
