@@ -11,7 +11,7 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
-[High performance physically based renderer in C++11](https://github.com/tunabrain/tungsten)
+[Rendering Resources](https://benedikt-bitterli.me/resources/)
 
 [Rendered In Toolbag](https://marmoset.co/category/artwork/toolbag-art/)
 
