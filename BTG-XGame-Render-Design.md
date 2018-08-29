@@ -11,6 +11,8 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
+[HDR+ Pipeline Implementation](http://timothybrooks.com/tech/hdr-plus/)
+
 [Halide: a language for image processing and computational photography](http://halide-lang.org/)
 
 [Scenes for pbrt-v3](https://www.pbrt.org/scenes-v3.html)
