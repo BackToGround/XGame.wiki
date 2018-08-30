@@ -62,6 +62,8 @@
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Asset Pipeline
+[VR体育馆和虚幻引擎：营造粉丝体验](https://www.unrealengine.com/zh-CN/blog/intel-vr-arena-and-unreal-engine-making-a-fan-experience)
+
 [Photo To Model Tool](https://github.com/stuffmatic/blam/wiki/User%27s-guide)
 
 [Modular Concepts for Game and Virtual Reality Assets](https://software.intel.com/en-us/articles/modular-concepts-for-game-and-virtual-reality-assets)
