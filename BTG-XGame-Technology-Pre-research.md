@@ -36,6 +36,8 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
+[Programmability of Graphics Pipelines](https://aras-p.info/texts/files/2018-i3D-ProgrammabilityOfGraphicsPipelines.pdf)
+
 [Become a Speed Demon: Being faster at everything you do in Unity](https://gumroad.com/d/5325f7b682e2add703e34c21203ec272)
 
 [Optimizing graphics rendering in Unity games](https://unity3d.com/cn/learn/tutorials/temas/performance-optimization/optimizing-graphics-rendering-unity-games)
