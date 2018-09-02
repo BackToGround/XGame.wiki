@@ -7,7 +7,6 @@
 
 [Basics Knowledge On Web](http://www.songho.ca/index.html)
 
-
 [Tile based rendering](http://note.youdao.com/noteshare?id=70e47957aa75bbd5e6084c19c09dea64)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
