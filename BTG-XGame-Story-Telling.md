@@ -2,6 +2,7 @@
 
 # 参考链接
 ## In game
+[GDC Narrative Talks](https://www.youtube.com/watch?v=BjrO-di22v8&index=2&list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe&t=0s)
 
 [HOW TO WRITE A GOOD GAME STORY](http://www.paladinstudios.com/2012/08/06/how-to-write-a-good-game-story-and-get-filthy-rich/)
 
