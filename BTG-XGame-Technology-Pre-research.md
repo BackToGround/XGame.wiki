@@ -70,7 +70,7 @@
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Asset Pipeline
-[Blender bake a texture in Cycles](https://www.youtube.com/watch?v=_UzmfFBnwAY)
+[Blender bake a texture in Cycles](https://www.youtube.com/watch?v=sB09T--_ZvU)
 
 [VR体育馆和虚幻引擎：营造粉丝体验](https://www.unrealengine.com/zh-CN/blog/intel-vr-arena-and-unreal-engine-making-a-fan-experience)
 
