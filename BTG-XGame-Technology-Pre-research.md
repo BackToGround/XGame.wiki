@@ -7,7 +7,7 @@
 
 [Basics Knowledge On Web](http://www.songho.ca/index.html)
 
-[OpenGL Insight](http://blog.openglinsights.com/)
+[OpenGL Insight](http://www.seas.upenn.edu/~pcozzi/OpenGLInsights/OpenGLInsights-TileBasedArchitectures.pdf)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
