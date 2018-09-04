@@ -58,6 +58,8 @@
 
 [Updated Crunch texture compression library](https://blogs.unity3d.com/cn/2017/11/15/updated-crunch-texture-compression-library/)
 # Renderer
+[Rendermain Resources](https://community.renderman.pixar.com/article/resources.html)
+
 [HDR Image-Based Lighting in Blender](https://gumroad.com/d/5325f7b682e2add703e34c21203ec272)
 
 [8-Bit Graphic](https://www.youtube.com/watch?v=aMcJ1Jvtef0)
