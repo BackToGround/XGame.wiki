@@ -1,15 +1,8 @@
 # XGame 项目管理
-## 代码管理
-Github
-
-## 文档管理
-Wiki
-
-## 进度管理
-每周组内同步一次
-
 
 # 参考链接
+[KSFramework](https://github.com/mr-kelly/KSFramework)
+
 [Blender Workboard](https://developer.blender.org/project/board/80/)
 
 [Fortnite预告片（为快速工作流创建实时开发流程）](https://cdn2.unrealengine.com/Unreal+Engine%2FEGC%2F%28CHS%29Fortnite-Trailer-Developing-a-real-time-pipeline-for-a-faster-workflow-dc2016593b1a879342feb037c7a0f6162dea4867.pdf)
