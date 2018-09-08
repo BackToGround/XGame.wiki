@@ -27,6 +27,8 @@
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
 
 # Unreal Engine Learn
+[Unreal Engine在线课程](https://academy.unrealengine.com/Class-Viewer/)
+
 [Unreal Studio](https://www.unrealengine.com/zh-CN/studio)
 
 [Unreal Engine 官方资源](https://www.unrealengine.com/zh-CN/resources)
