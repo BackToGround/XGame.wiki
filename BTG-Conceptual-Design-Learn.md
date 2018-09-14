@@ -31,6 +31,8 @@
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
 # 视频收集
+[小红书邓超：如何打造互联网这座虚拟的“城”](http://daxue.qq.com/content/content/id/4187)
+
 [GAMES-Webinar 报告](http://v.qq.com/vplus/87e85740e603f52f3becd2356a3493c4/foldervideos/j4q000701bjlwu0)
 
 [《天涯明月刀》研发和运营历程分享](http://gameinstitute.qq.com/course/detail/10032)
