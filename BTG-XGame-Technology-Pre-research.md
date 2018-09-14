@@ -80,6 +80,8 @@
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Asset Pipeline
+[Art Design Deep Dive: Using a 3D pipeline for 2D animation in Dead Cells](https://www.gamasutra.com/view/news/313026/Art_Design_Deep_Dive_Using_a_3D_pipeline_for_2D_animation_in_Dead_Cells.php)
+
 [Auto LOD](https://github.com/Unity-Technologies/AutoLOD)
 
 [Blender bake a texture in Cycles](https://www.youtube.com/watch?v=sB09T--_ZvU)
