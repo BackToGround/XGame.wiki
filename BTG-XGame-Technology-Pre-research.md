@@ -22,6 +22,8 @@
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
 # Enviornment Tools
+[Painting with MegaSplat](http://www.megasplat.com/tutorials.html)
+
 [Unite Berlin 2018 - Worldbuilding in Minutes Rapid Procedural Terrain & Scene Creation](https://www.youtube.com/watch?v=YPCghfsHdSg)
 
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
