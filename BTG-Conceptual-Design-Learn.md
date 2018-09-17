@@ -1,5 +1,5 @@
 # 博客收集
-[IGDA Japan](http://www.igda.jp/?page_id=152)
+[IGDA Japan](http://www.igda.jp/)
 
 [銀狐 Silver Fox 的碎碎唸](https://www.sfoxstudio.com/category/silverfox-talk-about-game/fox-thinking-plan-notes/)
 
