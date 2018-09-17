@@ -1,4 +1,6 @@
 # 博客收集
+[銀狐 Silver Fox 的碎碎唸](https://www.sfoxstudio.com/category/silverfox-talk-about-game/fox-thinking-plan-notes/)
+
 [Enrico Cerica Artstation](https://www.artstation.com/enricocerica)
 
 [曾建豪建築師事務所](http://www.chienhaotseng.com/)
