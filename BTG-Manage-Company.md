@@ -1,5 +1,5 @@
 # 参考链接
-[艾媒网](http://www.iimedia.cn/#shuju)
+[艾媒网](http://www.iimedia.cn/#home)
 
 [这次我努力把公司做小，创业老兵的十年生命感悟](https://zhuanlan.zhihu.com/p/24125051)
 
