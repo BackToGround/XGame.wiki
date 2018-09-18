@@ -18,6 +18,8 @@ Physically Based Rendering <br />
 
 [Android 显示原理简介](http://djt.qq.com/article/view/987)
 
+[SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
+
 ## Software
 [Ustwo Google Daydream Experiment](https://github.com/ustwo/daydream-experiment)
 
