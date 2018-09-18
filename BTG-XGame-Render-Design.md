@@ -11,6 +11,10 @@ Single-Pass Stereo rendering <br />
 Physically Based Rendering <br />
 
 # Reference
+## Hardware
+[Android Graphic](SurfaceFlinger: switch to vr desktop mode)
+
+## Software
 [Ustwo Google Daydream Experiment](https://github.com/ustwo/daydream-experiment)
 
 [Advances in Real-Time Rendering in 3D Graphics and Games](http://advances.realtimerendering.com/)
