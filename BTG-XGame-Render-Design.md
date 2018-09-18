@@ -12,6 +12,8 @@ Physically Based Rendering <br />
 
 # Reference
 ## Hardware
+[Android Graphic Architecture](https://source.android.com/devices/graphics/architecture.html#gralloc_HAL)
+
 [Android Graphic](https://source.android.com/devices/graphics)
 
 ## Software
