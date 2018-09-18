@@ -12,7 +12,7 @@ Physically Based Rendering <br />
 
 # Reference
 ## Hardware
-[Android Graphic](SurfaceFlinger: switch to vr desktop mode)
+[Android Graphic](https://source.android.com/devices/graphics)
 
 ## Software
 [Ustwo Google Daydream Experiment](https://github.com/ustwo/daydream-experiment)
