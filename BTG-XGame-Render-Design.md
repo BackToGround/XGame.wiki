@@ -16,6 +16,8 @@ Physically Based Rendering <br />
 
 [Android Graphic](https://source.android.com/devices/graphics)
 
+[Android 显示原理简介](http://djt.qq.com/article/view/987)
+
 ## Software
 [Ustwo Google Daydream Experiment](https://github.com/ustwo/daydream-experiment)
 
