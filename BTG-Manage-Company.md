@@ -1,4 +1,6 @@
 # 参考链接
+[在网络发展到极佳的未来，云游戏能否取代主机游戏？](https://www.zhihu.com/question/31222731)
+
 [艾媒网](http://www.iimedia.cn/#home)
 
 [这次我努力把公司做小，创业老兵的十年生命感悟](https://zhuanlan.zhihu.com/p/24125051)
