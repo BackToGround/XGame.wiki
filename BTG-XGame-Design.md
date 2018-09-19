@@ -41,6 +41,8 @@ VR沉浸体验 <br />
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[Jason Wang - From VR to VR+](https://www.youtube.com/watch?v=jqQMcTEvJAU&list=PLbI-gukyakYddt3-XnJJep6ZvJVQe2Ku7&index=2)
+
 [Earthlight in GCAP 2015](https://docs.google.com/presentation/d/1x4aXH4TzgjLDASX9tGGt_xD5G8oNBdhQ2lYFw-TG-Ww/edit)
 
 [寻找《高尔夫》](https://web.archive.org/web/20170921000256/http://www.chuapp.com/article/284231.html)
