@@ -21,6 +21,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[The science of spherical harmonics at Weta Digital](https://www.fxguide.com/featured/the-science-of-spherical-harmonics-at-weta-digital/)
+
 [Ustwo Google Daydream Experiment](https://github.com/ustwo/daydream-experiment)
 
 [Advances in Real-Time Rendering in 3D Graphics and Games](http://advances.realtimerendering.com/)
