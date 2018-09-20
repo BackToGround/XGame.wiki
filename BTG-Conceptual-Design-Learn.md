@@ -39,8 +39,6 @@
 # 视频收集
 [游戏软体工程师生存守则](https://www.youtube.com/watch?v=8YbBKPlk-0o&index=10&list=PLbI-gukyakYddt3-XnJJep6ZvJVQe2Ku7)
 
-[IGDATaiwan](https://www.youtube.com/user/IGDATaiwan)
-
 [小红书邓超：如何打造互联网这座虚拟的“城”](http://daxue.qq.com/content/content/id/4187)
 
 [GAMES-Webinar 报告](http://v.qq.com/vplus/87e85740e603f52f3becd2356a3493c4/foldervideos/j4q000701bjlwu0)
