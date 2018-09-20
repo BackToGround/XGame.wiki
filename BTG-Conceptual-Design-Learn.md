@@ -37,6 +37,8 @@
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
 # 视频收集
+[游戏软体工程师生存守则](https://www.youtube.com/watch?v=8YbBKPlk-0o&index=10&list=PLbI-gukyakYddt3-XnJJep6ZvJVQe2Ku7)
+
 [IGDATaiwan](https://www.youtube.com/user/IGDATaiwan)
 
 [小红书邓超：如何打造互联网这座虚拟的“城”](http://daxue.qq.com/content/content/id/4187)
