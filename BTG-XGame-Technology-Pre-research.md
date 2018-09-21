@@ -12,6 +12,8 @@
 [Tile based rendering](http://note.youdao.com/noteshare?id=70e47957aa75bbd5e6084c19c09dea64)
 
 [Mesh optimization library that makes indexed meshes more GPU-friendly](https://github.com/zeux/meshoptimizer)
+
+[The Joumal of Computer Graphics Techniques](http://www.jcgt.org/)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
