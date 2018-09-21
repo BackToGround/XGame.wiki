@@ -41,6 +41,8 @@ VR沉浸体验 <br />
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[赛式方法论（上）：为什么你的游戏做不完、做得烂？这究竟是为什么？](https://www.jianshu.com/p/ab4ad22bc929)
+
 [Jason Wang - From VR to VR+](https://www.youtube.com/watch?v=jqQMcTEvJAU&list=PLbI-gukyakYddt3-XnJJep6ZvJVQe2Ku7&index=2)
 
 [Earthlight in GCAP 2015](https://docs.google.com/presentation/d/1x4aXH4TzgjLDASX9tGGt_xD5G8oNBdhQ2lYFw-TG-Ww/edit)
