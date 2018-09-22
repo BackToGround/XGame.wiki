@@ -1,4 +1,6 @@
 # 参考链接
+[YC创业课](https://v.qq.com/x/cover/e1agn41rkeau382/e01610q7yt1.html)
+
 [2017年创业公司死亡报告](https://www.ximalaya.com/shangye/371675/p2/)
 
 [在网络发展到极佳的未来，云游戏能否取代主机游戏？](https://www.zhihu.com/question/31222731)
