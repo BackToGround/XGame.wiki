@@ -1,4 +1,6 @@
 # 博客收集
+[McGuire Computer Graphics Archive](http://casual-effects.com/data/)
+
 [ustwo blog](https://www.ustwo.com/blog/)
 
 [IGDA Japan](http://www.igda.jp/)
