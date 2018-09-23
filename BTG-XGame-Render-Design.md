@@ -12,6 +12,8 @@ Physically Based Rendering <br />
 
 # Reference
 ## Hardware
+[Metal 2 on A11 - Overview](https://developer.apple.com/videos/play/tech-talks/602/)
+
 [Android Graphic Architecture](https://source.android.com/devices/graphics/architecture.html#gralloc_HAL)
 
 [Android Graphic](https://source.android.com/devices/graphics)
