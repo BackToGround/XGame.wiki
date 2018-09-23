@@ -31,6 +31,8 @@
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
 
 # Unreal Engine Learn
+[Automotive Material Pack](https://docs.unrealengine.com/en-us/Studio/Automotive/AutomotiveMaterialPack)
+
 [Unreal Engine在线课程](https://academy.unrealengine.com/)
 
 [Unreal Studio](https://www.unrealengine.com/zh-CN/studio)
