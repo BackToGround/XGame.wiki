@@ -47,4 +47,4 @@
 
 [《天涯明月刀》研发和运营历程分享](http://gameinstitute.qq.com/course/detail/10032)
 
-[技术呈现精彩 腾讯专家讲解《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
+[《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
