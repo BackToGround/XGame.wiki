@@ -1,4 +1,6 @@
 # 博客收集
+[Unity Taiwan](https://unitytaiwan.blogspot.com/2018/07/pre-bake-360-360.html)
+
 [McGuire Computer Graphics Archive](http://casual-effects.com/data/)
 
 [ustwo blog](https://www.ustwo.com/blog/)
