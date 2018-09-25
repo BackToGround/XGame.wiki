@@ -23,6 +23,8 @@
 # Server
 [SpatialOS](https://docs.improbable.io/reference/13.2/shared/concepts/spatialos)
 
+[Photon Server](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
+
 # Animation
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
