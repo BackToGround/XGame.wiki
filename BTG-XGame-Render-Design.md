@@ -28,6 +28,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[Car Paint - Documentation](https://www.beffio.com/car-paint-documentation)
+
 [Metal Best Practices Guide](https://developer.apple.com/library/archive/documentation/3DDrawing/Conceptual/MTLBestPracticesGuide/index.html#//apple_ref/doc/uid/TP40016642-CH27-SW1)
 
 [The science of spherical harmonics at Weta Digital](https://www.fxguide.com/featured/the-science-of-spherical-harmonics-at-weta-digital/)
