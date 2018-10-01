@@ -1,4 +1,6 @@
 # 参考链接
+[About Innovate](https://www.kickstarter.com/projects/gloveone/gloveone-feel-virtual-reality)
+
 [每日优鲜徐正：3年长成独角兽](http://daxue.qq.com/content/content/id/4048)
 
 [移动观象台](http://mi.talkingdata.com/reports.html?category=IndustryReport)
