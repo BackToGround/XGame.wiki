@@ -51,6 +51,8 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
+[Unity Visual Effects Editor](https://github.com/Unity-Technologies/ScriptableRenderPipeline/wiki/Visual-Effects-Editor)
+
 [Unity Job System ECS](https://unity3d.com/cn/unity/features/job-system-ECS)
 
 [Demo Project using the Lightweight Render Pipeline from Unity3D](https://github.com/Verasl/BoatAttack)
