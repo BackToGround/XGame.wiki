@@ -1,4 +1,6 @@
 # 参考链接
+[每日优鲜徐正：3年长成独角兽](http://daxue.qq.com/content/content/id/4048)
+
 [移动观象台](http://mi.talkingdata.com/reports.html?category=IndustryReport)
 
 [YC创业课](http://v.qq.com/detail/e/e1agn41rkeau382.html)
