@@ -1,6 +1,8 @@
 # XGame 项目管理
 
 # 参考链接
+[6年研发终成空：做独立游戏一定要避开的大坑](http://www.gamelook.com.cn/2018/10/341225)
+
 [KSFramework](https://github.com/mr-kelly/KSFramework)
 
 [Blender Workboard](https://developer.blender.org/project/board/80/)
