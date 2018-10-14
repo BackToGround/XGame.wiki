@@ -17,6 +17,8 @@ Physically Based Rendering <br />
 [Metal 2 Accelerating graphics and much more](https://developer.apple.com/metal/)
 
 ## Hardware
+[Switch developer information leaked. Reveals A TON incl. hardware specs](https://www.neogaf.com/threads/rumor-switch-developer-information-leaked-reveals-a-ton-incl-hardware-specs.1343614/)
+
 [Metal 2 on A11 - Overview](https://developer.apple.com/videos/play/tech-talks/602/)
 
 [Android Graphic Architecture](https://source.android.com/devices/graphics/architecture.html#gralloc_HAL)
