@@ -51,7 +51,7 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
-[Unite Beijing 2018 Lightmap烘焙最佳實踐](https://www.youtube.com/watch?v=5s2V_E125co&t=6s)
+[Unite Beijing 2018 Lightmap烘焙最佳實踐](https://v.douyu.com/show/NVm0WKpJKJQvJeBP)
 
 [A repository used to teach the basics of Unity's SRP feature in 2018](https://arturonereu.github.io/SRP101/)
 
