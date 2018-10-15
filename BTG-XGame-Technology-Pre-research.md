@@ -14,6 +14,8 @@
 [Mesh optimization library that makes indexed meshes more GPU-friendly](https://github.com/zeux/meshoptimizer)
 
 [The Joumal of Computer Graphics Techniques](http://www.jcgt.org/)
+
+[Unity Lighting](https://catlikecoding.com/unity/tutorials/rendering/part-5/)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
