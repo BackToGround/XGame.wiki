@@ -1,4 +1,6 @@
 # 博客收集
+[Inside the tools and techniques used to build The Crew 2's open world](http://gamasutra.com/view/news/325889/QA_Inside_the_tools_and_techniques_used_to_build_The_Crew_2s_open_world.php)
+
 [TECHNICAL ART PRINCIPLES](http://colourmath.com/technical-art-principles/)
 
 [Unity Taiwan](https://unitytaiwan.blogspot.com/)
