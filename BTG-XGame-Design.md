@@ -41,6 +41,8 @@ VR沉浸体验 <br />
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[VR Design Principles in "RIGS: Mechanized Combat League"](http://gamasutra.com/blogs/PeteEllis/20181015/328563/VR_Design_Principles_in_quotRIGS_Mechanized_Combat_Leaguequot.php)
+
 [视频游戏与空间认知 Video Games and Spatial Cognition](http://gad.qq.com/article/detail/250138)
 
 [赛式方法论（上）：为什么你的游戏做不完、做得烂？这究竟是为什么？](https://www.jianshu.com/p/ab4ad22bc929)
