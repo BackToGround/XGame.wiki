@@ -30,7 +30,7 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
-[GPU-Driven Rendering Pipeline](http://advances.realtimerendering.com/s2015/aaltonenhaar_siggraph2015_combined_final_footer_220dpi.pdf)
+[gdc18 farcry5 地形技术](https://blog.csdn.net/toughbro/article/details/80363643)
 
 [Unity Light Probe Tool](https://github.com/tenghaowang/Unity_GIBlender)
 
