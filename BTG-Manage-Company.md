@@ -1,4 +1,6 @@
 # 参考链接
+[写稿佬讲古：育碧的30年伟大航行](https://zhuanlan.zhihu.com/p/24602342)
+
 [About Innovate](https://www.kickstarter.com/projects/gloveone/gloveone-feel-virtual-reality)
 
 [每日优鲜徐正：3年长成独角兽](http://daxue.qq.com/content/content/id/4048)
