@@ -18,6 +18,8 @@
 [Unity Lighting](https://catlikecoding.com/unity/tutorials/rendering/part-5/)
 
 [Physically Based Rendering : From Theory To Implementation](http://www.pbr-book.org/)
+
+[The Book of Shaders](https://thebookofshaders.com/)
 # Practice
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
