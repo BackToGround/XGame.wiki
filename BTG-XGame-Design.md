@@ -41,6 +41,8 @@ VR沉浸体验 <br />
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[Galaxy69 - Dragonfly](https://www.artstation.com/artwork/6aak5N)
+
 [Planet Minecraft](https://www.planetminecraft.com/)
 
 [VR Design Principles in "RIGS: Mechanized Combat League"](http://gamasutra.com/blogs/PeteEllis/20181015/328563/VR_Design_Principles_in_quotRIGS_Mechanized_Combat_Leaguequot.php)
