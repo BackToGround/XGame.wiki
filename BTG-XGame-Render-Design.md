@@ -12,6 +12,8 @@ Physically Based Rendering <br />
 
 # Reference
 ## System
+[Android组件设计思想](https://www.kancloud.cn/alex_wsc/androids/472142)
+
 [Android源码阅读](http://androidxref.com/)
 
 [Metal 2 Accelerating graphics and much more](https://developer.apple.com/metal/)
