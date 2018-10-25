@@ -59,6 +59,8 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
+[Unite Los Angeles](https://blogs.unity3d.com/cn/2018/10/24/a-peek-at-the-new-visual-effect-graph-cinecast-our-first-sample-game-and-more-from-unite-los-angeles/)
+
 [Unite Beijing 2018 Lightmap烘焙最佳實踐](https://v.douyu.com/show/NVm0WKpJKJQvJeBP)
 
 [A repository used to teach the basics of Unity's SRP feature in 2018](https://arturonereu.github.io/SRP101/)
