@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[GPU-Gems-Book-Source-Code](https://github.com/QianMo/GPU-Gems-Book-Source-Code)
+
 [READINGS ON PHYSICALLY BASED RENDERING](https://interplayoflight.wordpress.com/2013/12/30/readings-on-physically-based-rendering/)
 
 [gdc18 farcry5 地形技术](https://blog.csdn.net/toughbro/article/details/80363643)
