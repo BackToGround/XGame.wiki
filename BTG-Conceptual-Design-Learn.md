@@ -1,4 +1,6 @@
 # 博客收集
+[Game-Programmer-Study-Notes](https://github.com/QianMo/Game-Programmer-Study-Notes)
+
 [Ryan Wang ［Technical Artist］](http://www.tenghaowang.com/)
 
 [The Greatest Video Game Music](https://music.douban.com/subject/6885262/)
