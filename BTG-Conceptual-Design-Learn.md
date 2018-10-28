@@ -1,4 +1,6 @@
 # 博客收集
+[Ryan Wang ［Technical Artist］](http://www.tenghaowang.com/)
+
 [The Greatest Video Game Music](https://music.douban.com/subject/6885262/)
 
 [3DCoat Gallery](http://3dcoat.com/cn/gallery/)
