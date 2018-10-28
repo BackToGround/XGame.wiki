@@ -1,4 +1,6 @@
 # 博客收集
+[The Greatest Video Game Music](https://music.douban.com/subject/6885262/)
+
 [3DCoat Gallery](http://3dcoat.com/cn/gallery/)
 
 [Inside the tools and techniques used to build The Crew 2's open world](http://gamasutra.com/view/news/325889/QA_Inside_the_tools_and_techniques_used_to_build_The_Crew_2s_open_world.php)
