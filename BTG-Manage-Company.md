@@ -1,4 +1,6 @@
 # 参考链接
+[史玉柱：我是怎么做游戏策划的  ](https://bbs.gameres.com/thread_216438_1_1.html)
+
 [广升孙荣卫：握着手机闯入车联网](https://www.adups.com/article/show_article.php?id=249)
 
 [写稿佬讲古：育碧的30年伟大航行](https://zhuanlan.zhihu.com/p/24602342)
