@@ -29,6 +29,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[Facebook是如何支持80万并发视频流直播的](http://www.infoq.com/cn/articles/facebook-video-broadcast-face-80w-concurrent-audience)
+
 [SpatialOS](https://docs.improbable.io/reference/13.2/shared/concepts/spatialos)
 
 [Photon Server](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
