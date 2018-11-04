@@ -39,7 +39,9 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
-[梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
+[为什么像《刀剑Online》这样的网游很少](https://www.zhihu.com/question/23691840)
+
+[史玉柱：我是怎么做游戏策划的  ](https://bbs.gameres.com/thread_216438_1_1.html)
 
 [Uncharted: The Lost Legacy](https://www.blocktober.coojam.com/)
 
