@@ -1,4 +1,6 @@
 # 参考链接
+[为什么像《刀剑Online》这样的网游很少](https://www.zhihu.com/question/23691840)
+
 [一篇文章看懂财报](https://www.processon.com/mindmap/5ba0c03ee4b0534c9be121e5)
 
 [史玉柱：我是怎么做游戏策划的  ](https://bbs.gameres.com/thread_216438_1_1.html)
