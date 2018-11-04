@@ -41,6 +41,8 @@ VR沉浸体验 <br />
 # 参考链接
 [为什么像《刀剑Online》这样的网游很少](https://www.zhihu.com/question/23691840)
 
+[GDC2012-为游戏设计师设计游戏](https://bbs.gameres.com/forum.php?mod=viewthread&tid=822009&highlight=gdc)
+
 [史玉柱：我是怎么做游戏策划的  ](https://bbs.gameres.com/thread_216438_1_1.html)
 
 [Uncharted: The Lost Legacy](https://www.blocktober.coojam.com/)
