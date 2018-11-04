@@ -1,10 +1,6 @@
 # 参考链接
 [一篇文章看懂财报](https://www.processon.com/mindmap/5ba0c03ee4b0534c9be121e5)
 
-[为什么像《刀剑Online》这样的网游很少](https://www.zhihu.com/question/23691840)
-
-[史玉柱：我是怎么做游戏策划的  ](https://bbs.gameres.com/thread_216438_1_1.html)
-
 [广升孙荣卫：握着手机闯入车联网](https://www.adups.com/article/show_article.php?id=249)
 
 [写稿佬讲古：育碧的30年伟大航行](https://zhuanlan.zhihu.com/p/24602342)
