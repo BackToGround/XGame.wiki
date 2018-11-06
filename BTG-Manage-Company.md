@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[用Android系统做出的游戏主机为何与XBOX、PS的游戏体验相去甚远？](https://www.zhihu.com/question/37317839/answer/71503921)
+
 [一篇文章看懂财报](https://www.processon.com/mindmap/5ba0c03ee4b0534c9be121e5)
 
 [广升孙荣卫：握着手机闯入车联网](https://www.adups.com/article/show_article.php?id=249)
