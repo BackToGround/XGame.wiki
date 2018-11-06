@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[移动平台延迟渲染](https://www.bilibili.com/read/cv779019/)
+
 [GPU-Gems-Book-Source-Code](https://github.com/QianMo/GPU-Gems-Book-Source-Code)
 
 [READINGS ON PHYSICALLY BASED RENDERING](https://interplayoflight.wordpress.com/2013/12/30/readings-on-physically-based-rendering/)
