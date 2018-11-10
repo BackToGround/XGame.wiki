@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[视频编码未来简史](https://zhuanlan.zhihu.com/p/29777317)
+
 [远望资本、迅雷创始人程浩：未来十年的主战场，to B ](https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247485588&idx=1&sn=28424901353a3aa3de98c8dd2d8faca3&chksm=feb69e37c9c117217f58cd6af83a16da57fb49464c966a818e7d7ee319a5b03ae52dc91dad11&mpshare=1&scene=1&srcid=1108pg0tcg4CJTelQo2haUlj&pass_ticket=RXPQSdN1gahZD1Wh%2FxejXhmzFmPT66P%2FezCIAimxYvM3E0UlG1RoCg%2BjvxyDFkjm#rd)
 
 [用Android系统做出的游戏主机为何与XBOX、PS的游戏体验相去甚远？](https://www.zhihu.com/question/37317839/answer/71503921)
