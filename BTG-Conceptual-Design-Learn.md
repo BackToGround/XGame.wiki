@@ -1,4 +1,6 @@
 # 博客收集
+[Official Tomb Raider Blog](http://tombraider.tumblr.com/)
+
 [Oneiros工作室](https://oneirosvr.com/download/)
 
 [You can and should recreate your actual room in SteamVR](https://www.vrheads.com/steamvr-home)
