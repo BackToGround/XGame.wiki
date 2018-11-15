@@ -41,6 +41,8 @@
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
 # Enviornment Tools
+[Terrain in Battlefield 3](https://media.contentapi.ea.com/content/dam/eacom/frostbite/files/gdc12-terrain-in-battlefield3.pdf)
+
 [Painting with MegaSplat](http://www.megasplat.com/tutorials.html)
 
 [Unite Berlin 2018 - Worldbuilding in Minutes Rapid Procedural Terrain & Scene Creation](https://www.youtube.com/watch?v=YPCghfsHdSg)
