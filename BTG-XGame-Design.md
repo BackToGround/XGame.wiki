@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[How to Survive in Gamedev for Eleven Years Without a Hit](https://www.youtube.com/watch?v=JmwbYl6f11c)
+
 [为什么像《刀剑Online》这样的网游很少](https://www.zhihu.com/question/23691840)
 
 [GDC2012-为游戏设计师设计游戏](https://bbs.gameres.com/forum.php?mod=viewthread&tid=822009&highlight=gdc)
