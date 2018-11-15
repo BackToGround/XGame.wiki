@@ -121,6 +121,8 @@
 [Physically Based Shading and Deferred Rendering for the Panda3D game engine](https://github.com/tobspr/RenderPipeline/)
 
 # Audio
+[Postmortem: Greater accessibility through audio in Killer Instinct](http://gamasutra.com/view/news/305735/Postmortem_Greater_accessibility_through_audio_in_Killer_Instinct.php)
+
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
 
 # Asset Pipeline
