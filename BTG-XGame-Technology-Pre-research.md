@@ -23,6 +23,8 @@
 
 [Best Practice: Setting up the Lighting Pipeline](https://docs.unity3d.com/Manual/BestPracticeLightingPipelines.html)
 # Practice
+[DOOM Open Source Release](https://github.com/id-Software/DOOM)
+
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
 
 # Programme Architecture Design
