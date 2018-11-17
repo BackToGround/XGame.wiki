@@ -1,4 +1,6 @@
 # 博客收集
+[《节奏天国》:那些年，我上了一堂任天堂的音乐课](https://note.youdao.com/share/?id=1f4b590139c8969d86d56d0e594e6dd1&type=note#/)
+
 [Official Tomb Raider Blog](http://tombraider.tumblr.com/)
 
 [Oneiros工作室](https://oneirosvr.com/download/)
