@@ -1,6 +1,8 @@
 # XGame 项目管理
 
 # 参考链接
+[游戏产业概论](https://www.coursera.org/learn/youxi-chanye-gailun)
+
 [6年研发终成空：做独立游戏一定要避开的大坑](http://www.gamelook.com.cn/2018/10/341225)
 
 [KSFramework](https://github.com/mr-kelly/KSFramework)
