@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[L.S的博客](http://www.lsngo.net/category/unityshader/)
+
 [Bakery - GPU Lightmapper](https://docs.google.com/document/d/19ZDUAVJA69YHLMMCzc3FOneTM5IfEGeiLd7P_qYfJ9c/edit)
 
 [Sleek Render - Lightning Fast Mobile Post Processing Effects](https://forum.unity.com/threads/sleek-render-lightning-fast-mobile-post-processing-effects.502181/)
