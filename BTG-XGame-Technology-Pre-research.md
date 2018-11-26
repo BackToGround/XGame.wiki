@@ -78,6 +78,8 @@
 [Render To Texture Blueprint Toolset](https://docs.unrealengine.com/en-us/Engine/Content/Tools/RenderToTextureTools)
 
 # Unity Engine Learn
+[Feature Preview: Incremental Garbage Collection](https://blogs.unity3d.com/cn/2018/11/26/feature-preview-incremental-garbage-collection/)
+
 [ABILITY TO CHANGE THE DOWNLOAD DIRECTORY OF THE ASSET STORE](https://feedback.unity3d.com/suggestions/ability-to-change-the-download-d)
 
 [Unite Los Angeles](https://blogs.unity3d.com/cn/2018/10/24/a-peek-at-the-new-visual-effect-graph-cinecast-our-first-sample-game-and-more-from-unite-los-angeles/)
