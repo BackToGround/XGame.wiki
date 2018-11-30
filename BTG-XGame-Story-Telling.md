@@ -15,6 +15,8 @@
 [从游戏到实时电影](https://connect.unity.com/p/jiang-yi-bing-cong-you-xi-dao-shi-shi-dian-ying-ppt?utm_campaign=connect_china_acquisition_Connect_promo_cn_1_201710&utm_content=2017-10-China-Connect-Newsletter-All_1&utm_medium=email&utm_source=Eloqua&elqTrackId=2d415dc21aab49abb4e97cdf43e4b25a&elq=c00ff8cb6ef94499b86afd314191d2f1&elqaid=8008&elqat=1&elqCampaignId=3877)
 
 ## Out of game
+[动漫分镜](https://www.jianshu.com/u/53f4aa457046)
+
 [Agent 327 - A feature film in progress](https://www.youtube.com/watch?v=a91yEF98ROs)
 
 http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
