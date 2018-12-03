@@ -5,6 +5,6 @@
 
 [斯坦福大学公开课 ：机器学习课程](http://open.163.com/special/opencourse/machinelearning.html)
 
-[Deep Learning Book Chinese Translation ](https://github.com/exacity/deeplearningbook-chinese)
+[Deep Learning Book Chinese Translation ](https://exacity.github.io/deeplearningbook-chinese/)
 # 代码实践
 [Code samples for the book: "Neural Networks and Deep Learning"](https://github.com/mnielsen/neural-networks-and-deep-learning)
