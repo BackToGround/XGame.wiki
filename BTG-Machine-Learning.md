@@ -1,3 +1,6 @@
+# 数学基础
+[高等微積分](https://www.youtube.com/watch?v=yYEMYP8u0sc)
+
 # 学习资料
 [Introduction to Machine Learning for Coders](http://course.fast.ai/ml)
 
