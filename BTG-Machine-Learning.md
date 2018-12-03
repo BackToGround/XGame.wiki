@@ -1,6 +1,9 @@
-# 参考链接
+# 学习资料
 [Introduction to Machine Learning for Coders](http://course.fast.ai/ml)
 
 [deeplearning.ai](https://mooc.study.163.com/university/deeplearning_ai#/c)
 
 [斯坦福大学公开课 ：机器学习课程](http://open.163.com/special/opencourse/machinelearning.html)
+
+# 代码实践
+[Code samples for the book: "Neural Networks and Deep Learning"](https://github.com/mnielsen/neural-networks-and-deep-learning)
