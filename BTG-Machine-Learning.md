@@ -1,5 +1,5 @@
 # 数学基础
-[高等微積分](https://www.youtube.com/watch?v=yYEMYP8u0sc)
+[高等微積分](http://ocw.aca.ntu.edu.tw/ntu-ocw/ocw/cou/101S130)
 
 # 学习资料
 [Introduction to Machine Learning for Coders](http://course.fast.ai/ml)
