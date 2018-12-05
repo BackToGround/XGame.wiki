@@ -131,6 +131,8 @@
 [Physically Based Shading and Deferred Rendering for the Panda3D game engine](https://github.com/tobspr/RenderPipeline/)
 
 # Audio
+[The spatial acoustics of NieR:Automata, and how we used Wwise to support various forms of gameplay- Part 1](https://blog.audiokinetic.com/the-spatial-acoustics-of-nierautomata-and-how-we-used-wwise-to-support-various-forms-of-gameplay-part-1/?utm_source=hs_email&utm_medium=email&utm_content=68056349&_hsenc=p2ANqtz-9iOZ8ACOgRLsqanbRcQ4HbcUk-A9_5LFCNJK46Ek5OfJ2EjmfhnLeTtXg7SXXydfddorf9D5AJQt4l8Fv1gH9vCzsEFA&_hsmi=68056349)
+
 [Postmortem: Greater accessibility through audio in Killer Instinct](http://gamasutra.com/view/news/305735/Postmortem_Greater_accessibility_through_audio_in_Killer_Instinct.php)
 
 [Unity support for Dolby Atmos](https://developer.dolby.com/blog/tazman-audio-unity-plugin-for-atmos/)
