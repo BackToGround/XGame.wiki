@@ -1,4 +1,6 @@
 # 博客收集
+[Matthew Palaje Indie Game Devlog](https://www.matthewpalaje.com/game-dev-blog/)
+
 [Audiokinetic 博客](https://blog.audiokinetic.com/)
 
 [《节奏天国》:那些年，我上了一堂任天堂的音乐课](https://note.youdao.com/share/?id=1f4b590139c8969d86d56d0e594e6dd1&type=note#/)
