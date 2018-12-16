@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[第一次创业时的心理学准备](https://zhuanlan.zhihu.com/p/23079508)
+
 [从触控放弃上市到Cocos完成A轮融资：陈昊芝分享八年创业历程](https://www.gameres.com/828069.html)
 
 [视频编码未来简史](https://zhuanlan.zhihu.com/p/29777317)
