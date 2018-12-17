@@ -1,4 +1,6 @@
 # 博客收集
+[GPU TALK](https://bensontao.wordpress.com/)
+
 [Matthew Palaje Indie Game Devlog](https://www.matthewpalaje.com/game-dev-blog/)
 
 [Audiokinetic 博客](https://blog.audiokinetic.com/)
