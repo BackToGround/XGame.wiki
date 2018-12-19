@@ -1,6 +1,8 @@
 # XGame 项目管理
 
 # 参考链接
+[如何管理一个游戏制作团队？](https://www.zhihu.com/question/305965824/answer/553545282)
+
 [游戏产业概论](https://www.coursera.org/learn/youxi-chanye-gailun)
 
 [6年研发终成空：做独立游戏一定要避开的大坑](http://www.gamelook.com.cn/2018/10/341225)
