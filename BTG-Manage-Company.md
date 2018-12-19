@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[幸福企业：让员工看得见自己的“成长”](http://www.hr.com.cn/p/1423414314)
+
 [BAT与一些创业公司是如何进行研发管理和绩效考核的？](https://www.zhihu.com/question/20190597/answer/206788448)
 
 [第一次创业时的心理学准备](https://zhuanlan.zhihu.com/p/23079508)
