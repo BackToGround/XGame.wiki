@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[管理的常识](https://www.zhihu.com/pub/reader/119556094/chapter/945094862178107392)
+
 [幸福企业：让员工看得见自己的“成长”](http://www.hr.com.cn/p/1423414314)
 
 [BAT与一些创业公司是如何进行研发管理和绩效考核的？](https://www.zhihu.com/question/20190597/answer/206788448)
