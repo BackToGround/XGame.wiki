@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[BAT与一些创业公司是如何进行研发管理和绩效考核的？](https://www.zhihu.com/question/20190597/answer/206788448)
+
 [第一次创业时的心理学准备](https://zhuanlan.zhihu.com/p/23079508)
 
 [从触控放弃上市到Cocos完成A轮融资：陈昊芝分享八年创业历程](https://www.gameres.com/828069.html)
