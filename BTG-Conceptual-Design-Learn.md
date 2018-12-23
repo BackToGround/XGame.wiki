@@ -1,8 +1,6 @@
 # 博客收集
 [Framed Ink](https://book.douban.com/subject/5399602/)
 
-[GPU TALK](https://bensontao.wordpress.com/)
-
 [Matthew Palaje Indie Game Devlog](https://www.matthewpalaje.com/game-dev-blog/)
 
 [Audiokinetic 博客](https://blog.audiokinetic.com/)
