@@ -10,4 +10,6 @@
 
 [Deep Learning Book Chinese Translation ](https://exacity.github.io/deeplearningbook-chinese/)
 # 代码实践
+[Tensor Jam: Shooting Hoops with Machine Learning](https://github.com/abehaskins/tf-jam)
+
 [Code samples for the book: "Neural Networks and Deep Learning"](https://github.com/mnielsen/neural-networks-and-deep-learning)
