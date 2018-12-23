@@ -1,7 +1,7 @@
 # XGame 项目管理
 
 # 参考链接
-[篝火访谈录：与铃木裕聊游戏](篝火访谈录：与铃木裕聊游戏 https://mwegame.qq.com/mainpage/detail?storyid=0_20181220195517_1rCmK8UMc)
+[篝火访谈录：与铃木裕聊游戏](https://mwegame.qq.com/mainpage/detail?storyid=0_20181220195517_1rCmK8UMc)
 
 [如何管理一个游戏制作团队？](https://www.zhihu.com/question/305965824/answer/553545282)
 
