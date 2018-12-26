@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[科技如何增加我们的时间资产](https://www.zhihu.com/remix/albums/1016355540762509312/tracks/1049331504223707136/share?utm_source=wechat_session&utm_medium=social&utm_member=MDUwMThhYzRhODM4MjQ5NzM0ZjhjM2ZjNGJmYWJhNzE%3D%0A)
+
 [管理的常识](https://www.zhihu.com/pub/reader/119556094/chapter/945094862178107392)
 
 [幸福企业：让员工看得见自己的“成长”](http://www.hr.com.cn/p/1423414314)
