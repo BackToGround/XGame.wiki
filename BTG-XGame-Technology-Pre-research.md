@@ -25,6 +25,7 @@
 
 [SGP Summer School Presentations](http://school.geometryprocessing.org/)
 
+[Hello GPU](https://www.artstation.com/artwork/gJR5GL)
 [Best Practice: Setting up the Lighting Pipeline](https://docs.unity3d.com/Manual/BestPracticeLightingPipelines.html)
 # Practice
 [DOOM Open Source Release](https://github.com/id-Software/DOOM)
