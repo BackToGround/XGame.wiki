@@ -1,5 +1,5 @@
 # 博客收集
-[Framed Ink](https://book.douban.com/subject/5399602/)
+[The Hunt  - Cyberpunk Pack](https://www.beffio.com/the-hunt)
 
 [Matthew Palaje Indie Game Devlog](https://www.matthewpalaje.com/game-dev-blog/)
 
