@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[如何制作一段游戏Demo？](https://mp.weixin.qq.com/s/ynMJUSd1MJCPU18x2nLMjQ)
+
 [《节奏天国》:那些年，我上了一堂任天堂的音乐课](https://note.youdao.com/share/?id=1f4b590139c8969d86d56d0e594e6dd1&type=note#/)
 
 [How to Survive in Gamedev for Eleven Years Without a Hit](https://www.youtube.com/watch?v=JmwbYl6f11c)
