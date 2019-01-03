@@ -2,6 +2,8 @@
 
 # 参考链接
 ## In game
+[Pushing Boundaries: Animating Expansion Packs for The Witcher 3 Wild Hunt](https://www.youtube.com/watch?v=zNhNMICRyAE)
+
 [ILMxLAB](https://www.ilmxlab.com/)
 
 [GDC Narrative Talks](https://www.youtube.com/watch?v=BjrO-di22v8&index=2&list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe&t=0s)
