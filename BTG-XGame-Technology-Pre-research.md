@@ -29,6 +29,8 @@
 [Best Practice: Setting up the Lighting Pipeline](https://docs.unity3d.com/Manual/BestPracticeLightingPipelines.html)
 
 # C++
+[C++, C# and Unity](http://lucasmeijer.com/posts/cpp_unity/)
+
 [Thoughts on Modern C++ and Game Dev](http://www.elbeno.com/blog/?p=1598)
 
 # Practice
