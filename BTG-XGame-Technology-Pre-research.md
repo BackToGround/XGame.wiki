@@ -28,6 +28,7 @@
 [Hello GPU](https://www.artstation.com/artwork/gJR5GL)
 [Best Practice: Setting up the Lighting Pipeline](https://docs.unity3d.com/Manual/BestPracticeLightingPipelines.html)
 
+[How to Start Learning Computer Graphics Programming](https://erkaman.github.io/posts/beginner_computer_graphics.html)
 # C++
 [C++, C# and Unity](http://lucasmeijer.com/posts/cpp_unity/)
 
