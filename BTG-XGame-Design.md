@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[张弢 《VR游戏的颠覆式设计》](http://bbs.vrcore.org/forum.php?mod=viewthread&tid=29)
+
 [Designing Sausage Sports Club](http://www.gamasutra.com/blogs/ChrisWade/20190107/323458/Designing_Sausage_Sports_Club.php)
 
 [如何制作一段游戏Demo？](https://mp.weixin.qq.com/s/ynMJUSd1MJCPU18x2nLMjQ)
