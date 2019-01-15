@@ -1,4 +1,6 @@
 # 博客收集
+[Xoio future](https://future.xoio.de/)
+
 [Freelance Concept Artist: Paul Chadeisson](https://paulchadeisson.com/projects)
 
 [The Hunt  - Cyberpunk Pack](https://www.beffio.com/the-hunt)
