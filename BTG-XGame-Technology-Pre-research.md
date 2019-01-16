@@ -45,6 +45,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[Understanding High Fidelity's Architecture](https://docs.highfidelity.com/get-started/what-is-high-fidelity/architecture)
+
 [Deep dive into networking for Unity's FPS Sample game - Unite LA](https://www.youtube.com/watch?v=k6JTaFE7SYI)
 
 [About Unity.Networking.Transport](https://github.com/Unity-Technologies/multiplayer/blob/master/com.unity.transport/Documentation/index.md)
