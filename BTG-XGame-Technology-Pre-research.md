@@ -59,6 +59,8 @@
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
 # Enviornment Tools
+[Walk through an infinite, procedurally generated city ](https://github.com/marian42/wavefunctioncollapse)
+
 [River Simulation in Houdini & UE4](https://80.lv/articles/006sdf-river-simulation-with-simonschreibt/)
 
 [Terrain in Battlefield 3](https://media.contentapi.ea.com/content/dam/eacom/frostbite/files/gdc12-terrain-in-battlefield3.pdf)
