@@ -37,6 +37,8 @@
 [Thoughts on Modern C++ and Game Dev](http://www.elbeno.com/blog/?p=1598)
 
 # Practice
+[创作绚丽的粒子星系](http://forum.china.unity3d.com/thread-33220-1-1.html)
+
 [DOOM Open Source Release](https://github.com/id-Software/DOOM)
 
 [Working with lighting in Unity – theory and practice](https://unionassets.com/blog/working-with-lighting-in-unity-theory-and-practice-462)
