@@ -1,4 +1,6 @@
 # 博客收集
+[上田文人Blog](http://www.gendesign.co.jp/)
+
 [Xoio future](https://future.xoio.de/)
 
 [Freelance Concept Artist: Paul Chadeisson](https://paulchadeisson.com/projects)
