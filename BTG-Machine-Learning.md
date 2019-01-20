@@ -2,6 +2,8 @@
 [高等微積分](http://ocw.aca.ntu.edu.tw/ntu-ocw/ocw/cou/101S130)
 
 # 学习资料
+[Andrew Ng on Building a Career in Machine Learning](https://www.youtube.com/watch?v=4kiHsIaK9_w&t=1186s)
+
 [Introduction to Machine Learning for Coders](http://course.fast.ai/ml)
 
 [deeplearning.ai](https://mooc.study.163.com/university/deeplearning_ai#/c)
