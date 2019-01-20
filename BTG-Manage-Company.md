@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[梁其伟的反思与《影之刃》的未来](https://www.gameres.com/835282.html)
+
 [共生-未来组织的进化路径](https://daxue.qq.com/content/content/id/4356)
 
 [被欠款的供应商：我们没有“燃点”](http://www.tmtpost.com/3712730.html)
