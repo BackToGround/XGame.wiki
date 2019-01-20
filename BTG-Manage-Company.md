@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[共生-未来组织的进化路径](https://daxue.qq.com/content/content/id/4356)
+
 [被欠款的供应商：我们没有“燃点”](http://www.tmtpost.com/3712730.html)
 
 [Unity分享會之獨立開發者經驗分享](https://www.youtube.com/watch?v=mMPGHH_lWnc)
