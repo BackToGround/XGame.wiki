@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[关于游戏趣味性起源和构成的相关探讨](http://gamerboom.com/archives/89975)
+
 [VRCore技术交流](http://bbs.vrcore.org/forum.php?mod=forumdisplay&fid=2)
 
 [Designing Sausage Sports Club](http://www.gamasutra.com/blogs/ChrisWade/20190107/323458/Designing_Sausage_Sports_Club.php)
