@@ -77,6 +77,9 @@
 
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
 
+# ValveSoftware Learn
+[Moondust - Knuckles Tech Demos](https://github.com/ValveSoftware/Moondust)
+
 # Oculus Technology Learn
 [October Platform Updates: Rift’s Updated Core Software Experience, Plus Some Halloween Tre](https://www.oculus.com/blog/october-platform-updates-rifts-updated-core-software-experience-plus-some-halloween-treats/)
 
