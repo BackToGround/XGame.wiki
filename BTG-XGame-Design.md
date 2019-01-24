@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[这四点让你知道好的关卡设计师是如何思考问题的](http://youxiputao.com/articles/6965)
+
 [关于游戏趣味性起源和构成的相关探讨](http://gamerboom.com/archives/89975)
 
 [VRCore技术交流](http://bbs.vrcore.org/forum.php?mod=forumdisplay&fid=2)
