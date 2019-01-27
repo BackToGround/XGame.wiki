@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[半条命2开发者谈改良版的去中心化流程在游戏制作中的应用](http://gamerboom.com/archives/95892)
+
 [这四点让你知道好的关卡设计师是如何思考问题的](http://youxiputao.com/articles/6965)
 
 [关于游戏趣味性起源和构成的相关探讨](http://gamerboom.com/archives/89975)
