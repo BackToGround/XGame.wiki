@@ -47,6 +47,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[Pebble分布式开发框架](https://github.com/tencent/pebble)
+
 [Understanding High Fidelity's Architecture](https://docs.highfidelity.com/get-started/what-is-high-fidelity/architecture)
 
 [Deep dive into networking for Unity's FPS Sample game - Unite LA](https://www.youtube.com/watch?v=k6JTaFE7SYI)
