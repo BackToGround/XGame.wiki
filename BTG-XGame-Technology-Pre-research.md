@@ -64,6 +64,8 @@
 [Photon Server](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
 # Animation
+[Physics-Based Character Animation](https://80.lv/articles/cascadeur-physics-based-character-animation/)
+
 [Special symposium with the staff of The Last Guardian](http://gendesign.co.jp/qa_01/interview01en.html)
 
 # Enviornment Tools
