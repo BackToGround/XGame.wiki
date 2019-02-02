@@ -32,7 +32,7 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
-[The Art of Firewatch (GDC 2015)](https://www.youtube.com/watch?v=ZYnS3kKTcGg)
+[The Art of Firewatch (GDC 2015): Fog Effect](https://www.youtube.com/watch?v=ZYnS3kKTcGg)
 
 [Technically Art Harry Alisavakis](https://halisavakis.com/archive/)
 
