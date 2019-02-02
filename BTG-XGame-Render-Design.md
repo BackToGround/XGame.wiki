@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[Harry Alisavakis](https://halisavakis.com/archive/)
+
 [Matcap Shader 详解](https://zhuanlan.zhihu.com/p/37702186?utm_source=wechat_session&utm_medium=social&utm_oi=64364925157376)
 
 [Unity3d Tools](http://kemalakay.com/?page_id=16)
