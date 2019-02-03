@@ -1,3 +1,6 @@
+# 愿景
+[How we teach computers to understand pictures | Fei Fei Li](https://www.youtube.com/watch?v=40riCqvRoMs)
+
 # 数学基础
 [高等微積分](http://ocw.aca.ntu.edu.tw/ntu-ocw/ocw/cou/101S130)
 
