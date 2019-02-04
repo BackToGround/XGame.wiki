@@ -1,7 +1,10 @@
 # XGame Story
 
+
 # 参考链接
 ## In game
+[Unity即時運算日式動畫《The Phantom Knowledge》案例分享](https://www.youtube.com/watch?v=xRllzsUQz60)
+
 [Pushing Boundaries: Animating Expansion Packs for The Witcher 3 Wild Hunt](https://www.youtube.com/watch?v=zNhNMICRyAE)
 
 [ILMxLAB](https://www.ilmxlab.com/)
