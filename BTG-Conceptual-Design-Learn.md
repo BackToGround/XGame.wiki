@@ -1,4 +1,6 @@
 # 博客收集
+[Syntopia Generative Art, 3D Fractals, Creative Computing](http://blog.hvidtfeldts.net/)
+
 [上田文人Blog](http://www.gendesign.co.jp/)
 
 [Xoio future](https://future.xoio.de/)
