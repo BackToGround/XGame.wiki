@@ -71,6 +71,8 @@
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
 # 视频收集
+[游戏创新和探索](https://gameinstitute.qq.com/course/detail/10150)
+
 [The Future of AR/VR - Alvin Graylin](https://www.youtube.com/watch?v=c4DdOQB3uQk&t=1236s)
 
 [游戏软体工程师生存守则](https://www.youtube.com/watch?v=8YbBKPlk-0o&index=10&list=PLbI-gukyakYddt3-XnJJep6ZvJVQe2Ku7)
