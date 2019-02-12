@@ -39,6 +39,8 @@ VR沉浸体验 <br />
 [Drone Game Play](https://dronethegame.com/gameplay/)
 
 # 参考链接
+[如何做好移动电竞？《穿越火线:枪战王者》电竞体系全面复盘](https://gameinstitute.qq.com/article/10011)
+
 [The 12 Most Helpful Youtube Channels](https://www.gamedesigning.org/gaming/helpful-youtube-channels/)
 
 [半条命2开发者谈改良版的去中心化流程在游戏制作中的应用](http://gamerboom.com/archives/95892)
