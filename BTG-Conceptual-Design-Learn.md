@@ -1,5 +1,5 @@
 # 博客收集
-[图形/渲染工程师](https://habr.com/en/users/forhaxed/posts/)
+[ForhaxeD: 图形/渲染工程师](https://habr.com/en/users/forhaxed/posts/)
 
 [Syntopia Generative Art, 3D Fractals, Creative Computing](http://blog.hvidtfeldts.net/)
 
