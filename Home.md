@@ -6,6 +6,9 @@ The project has two schedule:
 * [Technical PreResearch](https://github.com/BackToGround/XGame/projects/1?fullscreen=true)
 * [XGame Plan Ⅰ](https://github.com/BackToGround/XGame/projects/2?fullscreen=true)
 
+My other works
+https://zhuanlan.zhihu.com/c_1064193627131109376
+
 
 
 
