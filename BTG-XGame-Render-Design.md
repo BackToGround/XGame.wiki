@@ -32,7 +32,7 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
-[Create High-Quality Light Fixtures in Unity](https://blogs.unity3d.com/cn/2019/02/05/create-high-quality-light-fixtures-in-unity/)
+[Create High-Quality Light Fixtures in Unity](https://docs.unity3d.com/uploads/ExpertGuides/Create_High-Quality_Light_Fixtures_in_Unity.pdf)
 
 [Fog Effect](https://www.youtube.com/watch?v=ZYnS3kKTcGg)
 
