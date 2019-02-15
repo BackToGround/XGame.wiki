@@ -240,6 +240,8 @@
 [Octahedral Impostors](http://shaderbits.com/blog/octahedral-impostors/)
 
 # Native Plugin
+[Android NDK samples with Android Studio](https://github.com/googlesamples/android-ndk)
+
 [GPU time metric for Unity apps (currently limited to Android/GLES)](https://github.com/google/render-timing-for-unity)
 
 [[OUUG] - Karman Interactive - Native Plugins In Unity](https://www.youtube.com/watch?v=KDBeQY9-TIE)
