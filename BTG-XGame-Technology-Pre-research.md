@@ -1,7 +1,7 @@
 # Basics
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
 
-[DECODING A PROJECTION MATRIX](http://xdpixel.com/decoding-a-projection-matrix/)
+[decoding a projection matrix](http://xdpixel.com/decoding-a-projection-matrix/)
 
 [how a multi threaded renderer works](http://xdpixel.com/how-a-multi-threaded-renderer-works/)
 
