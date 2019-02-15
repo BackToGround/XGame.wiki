@@ -1,9 +1,9 @@
 # Basics
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
 
-[decoding a projection matrix](http://xdpixel.com/decoding-a-projection-matrix/)
+[Decoding a projection matrix](http://xdpixel.com/decoding-a-projection-matrix/)
 
-[how a multi threaded renderer works](http://xdpixel.com/how-a-multi-threaded-renderer-works/)
+[How a multi threaded renderer works](http://xdpixel.com/how-a-multi-threaded-renderer-works/)
 
 [Carmack_iPhone_development](https://github.com/id-Software/Wolf3D-iOS/blob/master/Carmack_iPhone_development.doc)
 
