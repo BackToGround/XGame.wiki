@@ -7,7 +7,7 @@ The project has two schedule:
 * [XGame Plan Ⅰ](https://github.com/BackToGround/XGame/projects/2?fullscreen=true)
 
 My other works
-https://zhuanlan.zhihu.com/c_1064193627131109376
+[Learning computer graphic from shadertoy](https://zhuanlan.zhihu.com/c_1064193627131109376)
 
 
 
