@@ -7,8 +7,6 @@
 
 [被欠款的供应商：我们没有“燃点”](http://www.tmtpost.com/3712730.html)
 
-[Unity分享會之獨立開發者經驗分享](https://www.youtube.com/watch?v=mMPGHH_lWnc)
-
 [腾讯的历史](http://www.ruanyifeng.com/blog/2018/12/tencent.html)
 
 [科技如何增加我们的时间资产](https://www.zhihu.com/remix/albums/1016355540762509312/tracks/1049331504223707136/share?utm_source=wechat_session&utm_medium=social&utm_member=MDUwMThhYzRhODM4MjQ5NzM0ZjhjM2ZjNGJmYWJhNzE%3D%0A)
