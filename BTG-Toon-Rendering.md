@@ -1,4 +1,6 @@
 # 参考链接
+[Cartoon Vertex Color Shader](https://assetstore.unity.com/packages/vfx/shaders/cartoon-vertex-color-shader-136469)
+
 [Toony Colors](https://assetstore.unity.com/packages/vfx/shaders/toony-colors-free-3926)
 
 [UniVRMTest](https://github.com/dwango/UniVRMTest)
