@@ -1,4 +1,4 @@
-# 博客收集
+# Developer Blog
 [Twelve Minutes Development Blog](http://twelveminutesgame.com/blog/)
 
 [D.R.O.N.E](https://unity.com/madewith/drone#)
@@ -76,7 +76,8 @@
 [RTS Tutorial](http://stormtek.geek.nz/rts_tutorial/part1.php)
 
 [Unity 游戏开发总结](https://zhuanlan.zhihu.com/c_199694379)
-# 视频收集
+
+# Developer Video
 [游戏创新和探索](https://gameinstitute.qq.com/course/detail/10150)
 
 [The Future of AR/VR - Alvin Graylin](https://www.youtube.com/watch?v=c4DdOQB3uQk&t=1236s)
