@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[flash动画是如何兴起和衰退的？](https://blog.zengrong.net/post/1295.html)
+
 [联众20年变形记](https://www.huxiu.com/article/283009.html)
 
 [共生-未来组织的进化路径](https://daxue.qq.com/content/content/id/4356)
