@@ -1,4 +1,6 @@
 # Basics
+[游戏编程模式中文 ](https://github.com/Tingtingyu/Game-Programming-Patterns-CN)
+
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
 
 [Decoding a projection matrix](http://xdpixel.com/decoding-a-projection-matrix/)
