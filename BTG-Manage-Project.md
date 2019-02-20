@@ -1,6 +1,8 @@
 # XGame 项目管理
 
 # 参考链接
+[什么是项目管理](http://exam.chinapmp.cn/aboutpmp-view-1.shtml)
+
 [情景领导理论](https://www.jianshu.com/p/ebfceacbb940)
 
 [游戏开发中的成本管理](https://bbs.gameres.com/forum.php?mod=viewthread&tid=834655&from=portal)
