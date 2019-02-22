@@ -7,6 +7,8 @@
 # 学习资料
 [Andrew Ng on Building a Career in Machine Learning](https://www.youtube.com/watch?v=4kiHsIaK9_w&t=1186s)
 
+[Udacity X Apollo无人驾驶免费入门课程](http://apollo.auto/devcenter/courselist_cn.html?target=1)
+
 [Introduction to Machine Learning for Coders](http://course.fast.ai/ml)
 
 [deeplearning.ai](https://mooc.study.163.com/university/deeplearning_ai#/c)
