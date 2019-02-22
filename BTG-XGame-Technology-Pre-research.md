@@ -59,6 +59,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[MMO游戏方案推荐架构](https://www.aliyun.com/solution/game/mmo.html?spm=5176.8009219.952717.5.4c583171janWwj)
+
 [Pebble分布式开发框架](https://github.com/tencent/pebble)
 
 [Understanding High Fidelity's Architecture](https://docs.highfidelity.com/get-started/what-is-high-fidelity/architecture)
