@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[选择重于努力，请走向正确的正向通道上](https://news.mbalib.com/story/241481)
+
 [毒舌电影创始人何君：以内容为切口进入产业](https://daxue.qq.com/content/content/id/4056)
 
 [flash动画是如何兴起和衰退的？](https://blog.zengrong.net/post/1295.html)
@@ -58,5 +60,3 @@
 [战略规划](https://wiki.mbalib.com/wiki/%E6%88%98%E7%95%A5%E8%A7%84%E5%88%92)
 
 [并购家](http://www.ipoipo.cn/category-10.html)
-
-[选择重于努力，请走向正确的正向通道上](https://news.mbalib.com/story/241481)
