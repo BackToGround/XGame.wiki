@@ -101,6 +101,8 @@
 [Moondust - Knuckles Tech Demos](https://github.com/ValveSoftware/Moondust)
 
 # Oculus Technology Learn
+[Oculus Connect 2: ‘Gunjack’: The Making of a Gear VR Game](https://www.youtube.com/watch?v=Xs-0gisHoZA&index=8&list=PLL2xVXGs1SP4kxSKQsG40PCsItIujwznZ)
+
 [October Platform Updates: Rift’s Updated Core Software Experience, Plus Some Halloween Tre](https://www.oculus.com/blog/october-platform-updates-rifts-updated-core-software-experience-plus-some-halloween-treats/)
 
 # Unreal Engine Learn
