@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[资本力量](http://tv.cctv.com/2019/01/18/VIDET2Ypu6BSDR2xRLSE60So190118.shtml?spm=C55953877151.PHXsiQANZko2.0.0)
+
 [选择重于努力，请走向正确的正向通道上](https://news.mbalib.com/story/241481)
 
 [毒舌电影创始人何君：以内容为切口进入产业](https://daxue.qq.com/content/content/id/4056)
