@@ -1,5 +1,5 @@
 # 参考链接
-[复制：吉卜力工作室的水彩画复合材料](https://aqu.hatenablog.com/entry/20120622/1340324416)
+[复制：吉卜力工作室的水彩画复合材料](https://aqu.hatenablog.com/)
 
 [Cartoon Vertex Color Shader](https://assetstore.unity.com/packages/vfx/shaders/cartoon-vertex-color-shader-136469)
 
