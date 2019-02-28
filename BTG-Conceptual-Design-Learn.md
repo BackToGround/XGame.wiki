@@ -1,4 +1,4 @@
-# Developer Blog
+# Blog
 [HENDRIX DESIGN](http://hendrix-design.com/)
 
 [Twelve Minutes Development Blog](http://twelveminutesgame.com/blog/)
