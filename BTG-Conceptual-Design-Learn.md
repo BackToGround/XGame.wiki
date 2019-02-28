@@ -1,4 +1,6 @@
 # Developer Blog
+[HENDRIX DESIGN](http://hendrix-design.com/)
+
 [Twelve Minutes Development Blog](http://twelveminutesgame.com/blog/)
 
 [D.R.O.N.E](https://unity.com/madewith/drone#)
