@@ -1,4 +1,6 @@
 # Blog
+[JP Lee TA Blog](https://www.artstation.com/leegoonz/blog)
+
 [HENDRIX DESIGN](http://hendrix-design.com/)
 
 [Twelve Minutes Development Blog](http://twelveminutesgame.com/blog/)
