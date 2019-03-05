@@ -1,4 +1,6 @@
 # Blog
+[MISO ART WORKS](http://misokick.tumblr.com/)
+
 [JP Lee TA Blog](https://www.artstation.com/leegoonz/blog)
 
 [HENDRIX DESIGN](http://hendrix-design.com/)
