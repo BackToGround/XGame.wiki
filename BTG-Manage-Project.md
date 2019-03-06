@@ -5,6 +5,8 @@
 
 [PMBOK项目管理认知概要](https://www.cnblogs.com/SanMaoSpace/p/4748925.html)
 
+[PMP专家解析第六版](http://hellokittycn.com/chapter/70)
+
 [情景领导理论](https://www.jianshu.com/p/ebfceacbb940)
 
 [游戏开发中的成本管理](https://bbs.gameres.com/forum.php?mod=viewthread&tid=834655&from=portal)
