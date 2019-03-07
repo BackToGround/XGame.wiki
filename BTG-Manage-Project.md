@@ -1,6 +1,8 @@
 # XGame 项目管理
 
 # 参考链接
+[Video Game WBS ( Work Breakdown Structure)](https://creately.com/diagram/example/hu8yeokx2/Video%20Game%20WBS)
+
 [什么是项目管理](http://exam.chinapmp.cn/aboutpmp-view-1.shtml)
 
 [PMBOK项目管理认知概要](https://www.cnblogs.com/SanMaoSpace/p/4748925.html)
