@@ -92,6 +92,8 @@
 
 [GAMES-Webinar 报告](http://v.qq.com/vplus/87e85740e603f52f3becd2356a3493c4/foldervideos/j4q000701bjlwu0)
 
+[游戏程序员之路](https://gameinstitute.qq.com/course/detail/10018)
+
 [《天涯明月刀》研发和运营历程分享](http://gameinstitute.qq.com/course/detail/10032)
 
 [《天涯明月刀》5年研发历程复盘](https://gameinstitute.qq.com/talk/detail/10164)
