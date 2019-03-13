@@ -94,4 +94,6 @@
 
 [《天涯明月刀》研发和运营历程分享](http://gameinstitute.qq.com/course/detail/10032)
 
+[《天涯明月刀》5年研发历程复盘](https://gameinstitute.qq.com/talk/detail/10164)
+
 [《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
