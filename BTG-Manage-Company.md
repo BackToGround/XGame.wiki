@@ -3,6 +3,8 @@
 
 [资本力量](http://tv.cctv.com/2019/01/18/VIDET2Ypu6BSDR2xRLSE60So190118.shtml?spm=C55953877151.PHXsiQANZko2.0.0)
 
+[市场对VR行业的常见误解及解答](https://mp.weixin.qq.com/s/1i3aXKBZRXyLaqYO9N2WCw)
+
 [选择重于努力，请走向正确的正向通道上](https://news.mbalib.com/story/241481)
 
 [做对事赢一场，跟对人赢一生](https://mp.weixin.qq.com/s/qkevNv08FUef2HeNmoqH5Q)
