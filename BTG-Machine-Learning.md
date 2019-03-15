@@ -23,3 +23,6 @@
 
 # 论坛
 [分布式计算论坛](https://www.equn.com/forum/)
+
+# AI To Animation
+[Photo Wake-Up: 3D Character Animation from a Single Photo](https://grail.cs.washington.edu/projects/wakeup/)
