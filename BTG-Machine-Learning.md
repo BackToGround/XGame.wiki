@@ -1,7 +1,9 @@
 # 愿景
 [How we teach computers to understand pictures | Fei Fei Li](https://www.youtube.com/watch?v=40riCqvRoMs)
 
-# AI To Animation
+# AI应用场景
+[Explore how AI is transforming the media & entertainment industry](https://www.nvidia.com/en-us/design-visualization/industries/media-entertainment/?ncid=pa-nvi-frm-40748)
+
 [AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://getrad.co/)
 
 [Photo Wake-Up: 3D Character Animation from a Single Photo](https://grail.cs.washington.edu/projects/wakeup/)
