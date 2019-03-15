@@ -2,7 +2,7 @@
 [How we teach computers to understand pictures | Fei Fei Li](https://www.youtube.com/watch?v=40riCqvRoMs)
 
 # AI To Animation
-[AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://www.forbes.com/sites/nvidia/2018/05/09/ai-powered-motion-capture-a-radical-step-toward-modern-3d-content-pipelines/#767c4b0ab551)
+[AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://getrad.co/)
 
 [Photo Wake-Up: 3D Character Animation from a Single Photo](https://grail.cs.washington.edu/projects/wakeup/)
 
