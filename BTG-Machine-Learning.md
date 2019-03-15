@@ -1,6 +1,11 @@
 # 愿景
 [How we teach computers to understand pictures | Fei Fei Li](https://www.youtube.com/watch?v=40riCqvRoMs)
 
+# AI To Animation
+[AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://www.forbes.com/sites/nvidia/2018/05/09/ai-powered-motion-capture-a-radical-step-toward-modern-3d-content-pipelines/#767c4b0ab551)
+
+[Photo Wake-Up: 3D Character Animation from a Single Photo](https://grail.cs.washington.edu/projects/wakeup/)
+
 # 数学基础
 [高等微積分](http://ocw.aca.ntu.edu.tw/ntu-ocw/ocw/cou/101S130)
 
@@ -23,8 +28,3 @@
 
 # 论坛
 [分布式计算论坛](https://www.equn.com/forum/)
-
-# AI To Animation
-[AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://www.forbes.com/sites/nvidia/2018/05/09/ai-powered-motion-capture-a-radical-step-toward-modern-3d-content-pipelines/#767c4b0ab551)
-
-[Photo Wake-Up: 3D Character Animation from a Single Photo](https://grail.cs.washington.edu/projects/wakeup/)
