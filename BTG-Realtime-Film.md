@@ -1,5 +1,5 @@
 ## 参考链接
-[解析游戏关卡设计中的构图原则](http://youxiputao.com/articles/2835)
+[Gamasutra深入探讨游戏场景设计和构图中的元素与原则](http://gamerboom.com/archives/18860)
 
 [Alexis Van Hurkman –– Creating and Finessing](http://vanhurkman.com/wordpress/?p=2417)
 
