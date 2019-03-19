@@ -1,4 +1,4 @@
-# 历史
+# 历史教训
 [疯狂“套现”](http://m.elecfans.com/article/710691.html)
 
 # 参考链接
