@@ -1,3 +1,6 @@
+# 历史
+[疯狂“套现”](http://m.elecfans.com/article/710691.html)
+
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
