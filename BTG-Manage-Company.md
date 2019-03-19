@@ -9,10 +9,6 @@
 
 [市场对VR行业的常见误解及解答](https://mp.weixin.qq.com/s/1i3aXKBZRXyLaqYO9N2WCw)
 
-[选择重于努力，请走向正确的正向通道上](https://news.mbalib.com/story/241481)
-
-[做对事赢一场，跟对人赢一生](https://mp.weixin.qq.com/s/qkevNv08FUef2HeNmoqH5Q)
-
 [毒舌电影创始人何君：以内容为切口进入产业](https://daxue.qq.com/content/content/id/4056)
 
 [flash动画是如何兴起和衰退的？](https://blog.zengrong.net/post/1295.html)
