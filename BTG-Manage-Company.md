@@ -1,4 +1,6 @@
 # 历史教训
+[科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
+
 [疯狂“套现”](http://m.elecfans.com/article/710691.html)
 
 # 参考链接
