@@ -1,12 +1,11 @@
-# 历史教训
-[科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
-
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
 [民企再出发](http://tv.cctv.com/2019/01/13/VIDEsJrEldEjGwXIOlePjbbW190113.shtml?spm=C22284.P87019257382.E87019372442.25)
 
 [资本力量](http://tv.cctv.com/2019/01/18/VIDET2Ypu6BSDR2xRLSE60So190118.shtml?spm=C55953877151.PHXsiQANZko2.0.0)
+
+[科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
 
 [市场对VR行业的常见误解及解答](https://mp.weixin.qq.com/s/1i3aXKBZRXyLaqYO9N2WCw)
 
