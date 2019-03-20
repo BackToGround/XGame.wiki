@@ -5,6 +5,8 @@
 
 [资本力量](http://tv.cctv.com/2019/01/18/VIDET2Ypu6BSDR2xRLSE60So190118.shtml?spm=C55953877151.PHXsiQANZko2.0.0)
 
+[消失的盛大，永久的传奇](https://sns.npc6.com/cms/c-143/comid-0#commentdetail-0)
+
 [科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
 
 [市场对VR行业的常见误解及解答](https://mp.weixin.qq.com/s/1i3aXKBZRXyLaqYO9N2WCw)
