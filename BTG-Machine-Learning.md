@@ -3,6 +3,8 @@
 
 [The Future of AI with Kai-Fu Lee: Udacity Talks](https://www.youtube.com/watch?v=0u2qLxTK4mw)
 # AI应用场景
+[Photorealistic Landscapes](https://github.com/NVlabs/SPADE)
+
 [Explore how AI is transforming the media & entertainment industry](https://www.nvidia.com/en-us/design-visualization/industries/media-entertainment/?ncid=pa-nvi-frm-40748)
 
 [AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://getrad.co/)
