@@ -32,7 +32,7 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
-[UnityGraphicsProgramming3FrontCover](https://github.com/IndieVisualLab/UnityGraphicsProgramming3FrontCover)
+[UnityGraphicsProgramming3FrontCover](https://github.com/IndieVisualLab)
 
 [Create High-Quality Light Fixtures in Unity](https://docs.unity3d.com/uploads/ExpertGuides/Create_High-Quality_Light_Fixtures_in_Unity.pdf)
 
