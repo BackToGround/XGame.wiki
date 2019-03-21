@@ -48,6 +48,9 @@
 
 [Thoughts on Modern C++ and Game Dev](http://www.elbeno.com/blog/?p=1598)
 
+# Tools
+[A list of Game Development resources to make magic happen](https://github.com/ellisonleao/magictools)
+
 # Practice
 [waterfall](http://www.jespersather.se/portfolio/waterfall/)
 
