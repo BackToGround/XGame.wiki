@@ -7,6 +7,8 @@
 
 [从多个RGB摄像机实时捕捉人体运动](https://shiropen.com/seamless/vmocap)
 
+[Bring infinite variety into your 3D characters with our deep-learning personalization technology](https://www.loomai.com/)
+
 [Explore how AI is transforming the media & entertainment industry](https://www.nvidia.com/en-us/design-visualization/industries/media-entertainment/?ncid=pa-nvi-frm-40748)
 
 [AI-Powered Motion Capture: A Radical Step Toward Modern 3D Content Pipelines](https://getrad.co/)
