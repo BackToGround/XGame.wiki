@@ -111,6 +111,8 @@
 [October Platform Updates: Rift’s Updated Core Software Experience, Plus Some Halloween Tre](https://www.oculus.com/blog/october-platform-updates-rifts-updated-core-software-experience-plus-some-halloween-treats/)
 
 # Unreal Engine Learn
+[Lightmass Global Illumination](https://docs.unrealengine.com/en-US/Engine/Rendering/LightingAndShadows/Lightmass)
+
 [Automotive Material Pack](https://docs.unrealengine.com/en-us/Studio/Automotive/AutomotiveMaterialPack)
 
 [Unreal Engine在线课程](https://academy.unrealengine.com/)
