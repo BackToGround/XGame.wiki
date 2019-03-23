@@ -9,6 +9,8 @@
 
 [科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
 
+[爱奇艺VR 2018年发布会](http://data.store.iqiyi.com/cdn/vrcr/20181011/ct/pt/iqut_20181011.mp4)
+
 [市场对VR行业的常见误解及解答](https://mp.weixin.qq.com/s/1i3aXKBZRXyLaqYO9N2WCw)
 
 [毒舌电影创始人何君：以内容为切口进入产业](https://daxue.qq.com/content/content/id/4056)
