@@ -18,6 +18,8 @@
 [《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
 
 # Blog
+[Klemen Lozar Online Portfolio](http://www.klemenlozar.com/)
+
 [MISO ART WORKS](http://misokick.tumblr.com/)
 
 [JP Lee TA Blog](https://www.artstation.com/leegoonz/blog)
