@@ -64,6 +64,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[1500 Archers on a 28.8: Network Programming in Age of Empires and Beyond](http://www.gamasutra.com/view/feature/131503/1500_archers_on_a_288_network_.php?page=2)
+
 [MMO游戏方案推荐架构](https://www.aliyun.com/solution/game/mmo.html?spm=5176.8009219.952717.5.4c583171janWwj)
 
 [Pebble分布式开发框架](https://github.com/tencent/pebble)
