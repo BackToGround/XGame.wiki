@@ -52,6 +52,8 @@
 [A list of Game Development resources to make magic happen](https://github.com/ellisonleao/magictools)
 
 # Practice
+[Realtime VFX](https://realtimevfx.com/)
+
 [waterfall](http://www.jespersather.se/portfolio/waterfall/)
 
 [创作绚丽的粒子星系](http://forum.china.unity3d.com/thread-33220-1-1.html)
