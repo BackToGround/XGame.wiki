@@ -1,7 +1,23 @@
-# XGame Story
-
-
 # 参考链接
+## Out of game
+[PIXAR Graphics Technologies](http://graphics.pixar.com/)
+
+[Real-Time Graphics in Pixar Film Production](https://vimeo.com/180966864)
+
+[动漫分镜](https://www.jianshu.com/u/53f4aa457046)
+
+[Agent 327 - A feature film in progress](https://www.youtube.com/watch?v=a91yEF98ROs)
+
+http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
+
+[SpaceX究竟要如何移民火星—第一期：人类和太空的故事](http://mp.weixin.qq.com/s?__biz=MzA3MTg4Mjg1Mw==&mid=411062729&idx=1&sn=fc8170f780b19b7a592b30e3004209dc&scene=18#wechat_redirect)
+
+[Oculus' John Carmack Explains Virtual Reality in 5 Levels of Difficulty | WIRED](https://www.youtube.com/watch?v=akveRNY6Ulw)
+
+[Alexis Van Hurkman –– Creating and Finessing](http://vanhurkman.com/wordpress/?p=2417)
+
+[Unity and Shotgun](https://www.shotgunsoftware.com/blog/unity-integration-coming-next-year/)
+
 ## In game
 [Unity即時運算日式動畫《The Phantom Knowledge》案例分享](https://www.youtube.com/watch?v=xRllzsUQz60)
 
@@ -22,22 +38,3 @@
 [从游戏到实时电影](https://connect.unity.com/p/jiang-yi-bing-cong-you-xi-dao-shi-shi-dian-ying-ppt?utm_campaign=connect_china_acquisition_Connect_promo_cn_1_201710&utm_content=2017-10-China-Connect-Newsletter-All_1&utm_medium=email&utm_source=Eloqua&elqTrackId=2d415dc21aab49abb4e97cdf43e4b25a&elq=c00ff8cb6ef94499b86afd314191d2f1&elqaid=8008&elqat=1&elqCampaignId=3877)
 
 [Gamasutra深入探讨游戏场景设计和构图中的元素与原则](http://gamerboom.com/archives/18860)
-
-## Out of game
-[PIXAR Graphics Technologies](http://graphics.pixar.com/)
-
-[Real-Time Graphics in Pixar Film Production](https://vimeo.com/180966864)
-
-[动漫分镜](https://www.jianshu.com/u/53f4aa457046)
-
-[Agent 327 - A feature film in progress](https://www.youtube.com/watch?v=a91yEF98ROs)
-
-http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
-
-[SpaceX究竟要如何移民火星—第一期：人类和太空的故事](http://mp.weixin.qq.com/s?__biz=MzA3MTg4Mjg1Mw==&mid=411062729&idx=1&sn=fc8170f780b19b7a592b30e3004209dc&scene=18#wechat_redirect)
-
-[Oculus' John Carmack Explains Virtual Reality in 5 Levels of Difficulty | WIRED](https://www.youtube.com/watch?v=akveRNY6Ulw)
-
-[Alexis Van Hurkman –– Creating and Finessing](http://vanhurkman.com/wordpress/?p=2417)
-
-[Unity and Shotgun](https://www.shotgunsoftware.com/blog/unity-integration-coming-next-year/)
