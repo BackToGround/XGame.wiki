@@ -5,6 +5,8 @@
 
 [资本力量](http://tv.cctv.com/2019/01/18/VIDET2Ypu6BSDR2xRLSE60So190118.shtml?spm=C55953877151.PHXsiQANZko2.0.0)
 
+[一家爱好投资的科技公司，把自己“投”死了](https://www.huxiu.com/article/290879.html)
+
 [消失的盛大，永久的传奇](https://sns.npc6.com/cms/c-143/comid-0#commentdetail-0)
 
 [科技公司A股上市之后都做了什么？](https://www.eet-china.com/news/201706221517.html)
