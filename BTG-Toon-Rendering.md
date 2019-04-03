@@ -1,6 +1,8 @@
 # 参考链接
 [复制：吉卜力工作室的水彩画复合材料](https://aqu.hatenablog.com/)
 
+[【逆向】 龙珠斗士Z渲染实现](https://zhuanlan.zhihu.com/p/43840517)
+
 [Cartoon Vertex Color Shader](https://assetstore.unity.com/packages/vfx/shaders/cartoon-vertex-color-shader-136469)
 
 [Toony Colors](https://assetstore.unity.com/packages/vfx/shaders/toony-colors-free-3926)
