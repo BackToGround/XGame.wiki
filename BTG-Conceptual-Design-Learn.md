@@ -18,6 +18,8 @@
 [《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
 
 # Blog
+[ChenYong's Blog](http://blog.chenyong.me/)
+
 [Klemen Lozar Online Portfolio](http://www.klemenlozar.com/)
 
 [MISO ART WORKS](http://misokick.tumblr.com/)
