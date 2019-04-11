@@ -1,6 +1,8 @@
 # Basics
 [Vector3.Project](https://answers.unity.com/questions/1097270/project-a-vector3-onto-a-plane-orthographically.html)
 
+[GPU Architectures](https://drive.google.com/file/d/12ahbqGXNfY3V-1Gj5cvne2AH4BFWZHGD/view)
+
 [游戏编程模式中文 ](https://github.com/Tingtingyu/Game-Programming-Patterns-CN)
 
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
