@@ -68,6 +68,8 @@
 [Servo  Web browser engine ](https://github.com/servo/servo/wiki/Design)
 
 # Server
+[微信后台系统的演进之路](https://www.infoq.cn/article/the-road-of-the-growth-weixin-background)
+
 [1500 Archers on a 28.8: Network Programming in Age of Empires and Beyond](http://www.gamasutra.com/view/feature/131503/1500_archers_on_a_288_network_.php?page=2)
 
 [MMO游戏方案推荐架构](https://www.aliyun.com/solution/game/mmo.html?spm=5176.8009219.952717.5.4c583171janWwj)
