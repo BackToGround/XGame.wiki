@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[时代追光者：雷军](https://www.youtube.com/watch?v=WEVaUNXRyZA)
+
 [经纬中国纪录片——《生而不同》](https://www.matrixpartners.com.cn/index.php/zh/news/item/481-sebt)
 
 [民企再出发](http://tv.cctv.com/2019/01/13/VIDEsJrEldEjGwXIOlePjbbW190113.shtml?spm=C22284.P87019257382.E87019372442.25)
