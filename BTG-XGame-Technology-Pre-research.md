@@ -116,6 +116,10 @@
 
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
 
+# Google Developers Learn
+[Keynote + Tools and best practices to improve game quality (GDC 2019)](https://www.youtube.com/watch?v=SiVz3AnHhFI&list=PLOU2XLYxmsIKiWaPpfAT60S86NDTa5oAC&index=2&t=0s)
+
+
 # ValveSoftware Learn
 [Valve Index](https://www.valvesoftware.com/en/index/headset)
 
