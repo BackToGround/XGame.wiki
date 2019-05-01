@@ -119,6 +119,8 @@
 # Google Developers Learn
 [Android game development](https://developer.android.com/games)
 
+[Android vitals](https://developer.android.com/topic/performance/vitals)
+
 # ValveSoftware Learn
 [Valve Index](https://www.valvesoftware.com/en/index/headset)
 
