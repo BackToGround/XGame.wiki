@@ -7,6 +7,8 @@
 
 [GPU Architectures](https://drive.google.com/file/d/12ahbqGXNfY3V-1Gj5cvne2AH4BFWZHGD/view)
 
+[Fundamentals of Computer Graphics](https://book.douban.com/subject/3829906/)
+
 [游戏编程模式中文 ](https://github.com/Tingtingyu/Game-Programming-Patterns-CN)
 
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
