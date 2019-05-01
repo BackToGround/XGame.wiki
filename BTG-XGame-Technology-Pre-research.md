@@ -113,6 +113,8 @@
 [Gpu Instancer](http://www.gurbu.com/demobuilds)
 
 # ValveSoftware Learn
+[Valve Index](https://www.valvesoftware.com/en/index/headset)
+
 [Moondust - Knuckles Tech Demos](https://github.com/ValveSoftware/Moondust)
 
 # Oculus Technology Learn
