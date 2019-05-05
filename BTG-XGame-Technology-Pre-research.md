@@ -11,6 +11,8 @@
 
 [游戏编程模式中文 ](https://github.com/Tingtingyu/Game-Programming-Patterns-CN)
 
+[计算机相关知识——网络笔记](https://www.hhcycj.com/categories/ji-suan-ji.html)
+
 [OpenGL ES SDK for Android](https://arm-software.github.io/opengl-es-sdk-for-android/tutorials.html)
 
 [Decoding a projection matrix](http://xdpixel.com/decoding-a-projection-matrix/)
