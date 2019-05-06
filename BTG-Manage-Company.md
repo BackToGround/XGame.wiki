@@ -3,6 +3,8 @@
 
 [HTC与Valve的这些年：一开始就是开放性关系](http://www.heix.cn/special/a4097.html)
 
+[时代追光者：张朝阳](https://www.youtube.com/watch?v=x45OTDsXTlE)
+
 [时代追光者：雷军](https://www.youtube.com/watch?v=WEVaUNXRyZA)
 
 [经纬中国纪录片——《生而不同》](https://www.matrixpartners.com.cn/index.php/zh/news/item/481-sebt)
