@@ -25,6 +25,8 @@ http://bbs.saraba1st.com/2b/thread-1483090-1-1.html
 [Unity and Shotgun](https://www.shotgunsoftware.com/blog/unity-integration-coming-next-year/)
 
 ## In game
+[God of War](https://80.lv/articles/raising-kratos-documentary-is-here/)
+
 [Game Anim](https://www.gameanim.com/)
 
 [Unity即時運算日式動畫《The Phantom Knowledge》案例分享](https://www.youtube.com/watch?v=xRllzsUQz60)
