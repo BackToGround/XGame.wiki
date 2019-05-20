@@ -1,5 +1,7 @@
 # 参考链接
 ## Out of game
+[Emma (Pei-Hsuan) Shih](https://vimeo.com/user8265656)
+
 [ANIMVR](https://nvrmind.io/#features)
 
 [Unity VR 技术与电影《头号玩家》](https://connect.unity.com/p/unity-vr-ji-zhu-yu-dian-ying-tou-hao-wan-jia)
