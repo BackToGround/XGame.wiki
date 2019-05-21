@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[Community Component – Game breakdowns, visual effects, shaders, and falcons](https://blogs.unity3d.com/2019/04/20/community-component-game-breakdowns-visual-effects-shaders-and-falcons/)
+
 [Playcanvas Lightmapping](https://developer.playcanvas.com/en/user-manual/graphics/lighting/lightmapping/)
 
 [UnityGraphicsProgramming3FrontCover](https://github.com/IndieVisualLab)
