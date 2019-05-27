@@ -335,6 +335,8 @@
 [UNIGINE 2.4: New Multi-Layered Volumetric Clouds, New Terrain, Oil Refinery Demo](https://developer.unigine.com/en/devlog/20170206-unigine-2.4)
 
 # Procedural Mesh
+[Practical Procedural Generation for Everyone](https://www.youtube.com/watch?v=WumyfLEa6bU)
+
 [Procedural World](https://procworld.blogspot.com/2019/04/moonmaker.html)
 
 [A good start to learn Procedural mesh](http://jayelinda.com/)
