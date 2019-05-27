@@ -1,6 +1,8 @@
 # 参考链接
 [梁启超：论成败](http://mp.weixin.qq.com/s/CB7zmd62tymMB0NofnE7Wg)
 
+[创业中的游戏规则](https://www.youtube.com/watch?v=qJ_rLTAyvIQ&list=PL2P15rT-a4LHfd0qAVwCvE4GLGhUCJISz&index=2)
+
 [猶太人的致富金律](https://www.youtube.com/watch?v=HGeNvxrTHlc)
 
 [落地增长，任重而道远](https://www.growingio.com/video/zhangximeng-growth-long-way-to-go)
