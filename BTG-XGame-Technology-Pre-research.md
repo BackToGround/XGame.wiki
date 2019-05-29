@@ -1,4 +1,6 @@
 # Basics
+[Assistant Professor of Computer Science](https://sites.cs.ucsb.edu/~lingqi/#)
+
 [Matrix Transformations](https://jsantell.com/matrix-transformations)
 
 [Vector3.Project](https://answers.unity.com/questions/1097270/project-a-vector3-onto-a-plane-orthographically.html)
