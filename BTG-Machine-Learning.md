@@ -3,6 +3,8 @@
 
 [The Future of AI with Kai-Fu Lee: Udacity Talks](https://www.youtube.com/watch?v=0u2qLxTK4mw)
 # AI应用场景
+[AI Experiments](https://experiments.withgoogle.com/collection/ai)
+
 [Learnable Triangulation of Human Pose](https://saic-violet.github.io/learnable-triangulation/)
 
 [Photorealistic Landscapes](https://github.com/NVlabs/SPADE)
