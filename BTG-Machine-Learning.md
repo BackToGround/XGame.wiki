@@ -3,6 +3,8 @@
 
 [The Future of AI with Kai-Fu Lee: Udacity Talks](https://www.youtube.com/watch?v=0u2qLxTK4mw)
 # AI应用场景
+[Seamless Virtual Reality](https://shiropen.com/)
+
 [How computers learn to recognize objects instantly | Joseph Redmon](https://www.youtube.com/watch?v=Cgxsv1riJhI)
 
 [AI Experiments](https://experiments.withgoogle.com/collection/ai)
