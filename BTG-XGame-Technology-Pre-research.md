@@ -1,4 +1,6 @@
 # Basics
+[Chris Lattner: Compilers, LLVM, Swift, TPU, and ML Accelerators](https://lexfridman.com/chris-lattner/)
+
 [Assistant Professor of Computer Science](https://sites.cs.ucsb.edu/~lingqi/#)
 
 [Matrix Transformations](https://jsantell.com/matrix-transformations)
