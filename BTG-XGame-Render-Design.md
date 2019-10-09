@@ -32,6 +32,8 @@ Physically Based Rendering <br />
 [SurfaceFlinger概述](https://www.jianshu.com/p/824a9ddf68b9)
 
 ## Software
+[Unity Publications](https://unity.com/labs/publications#surface-gradient-based-bump-mapping-framework-2019)
+
 [GPU Instancer:FAQ](https://wiki.gurbu.com/index.php?title=GPU_Instancer:FAQ)
 
 [Community Component – Game breakdowns, visual effects, shaders, and falcons](https://blogs.unity3d.com/2019/04/20/community-component-game-breakdowns-visual-effects-shaders-and-falcons/)
