@@ -18,6 +18,8 @@
 [《天涯明月刀》客户端开发](https://gameinstitute.qq.com/course/detail/10015)
 
 # Blog
+[Jane Ng Environment Artist](http://janeng.com/wp/)
+
 [PORTFOLIO OF ANDRE CANTAREL - VFX ARTIST](http://www.andrecantarel.com/blog)
 
 [Tom's graphics research blog](https://www.twak.co.uk/#bottom)
