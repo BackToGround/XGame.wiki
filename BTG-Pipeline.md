@@ -1,4 +1,6 @@
 # 参考链接
+[HLOD](http://www.cs.unc.edu/~walk/hlod/paper/Erikson_HLODs_I3D01.pdf)
+
 [Using Photography Tricks in Environment Design](https://80.lv/articles/making-a-classroom-in-ue4-001agt-002mrs-003qxl/)
 
 [Create Counter-Strike in UE4](https://www.youtube.com/watch?v=hi7A6D0TDfQ&feature=youtu.be)
