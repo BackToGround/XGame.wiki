@@ -1,4 +1,6 @@
 # Basics
+[VR/AR最新研究](https://shiropen.com/seamless-vr-virtual-reality)
+
 [The mind behind Linux | Linus Torvalds](https://www.youtube.com/watch?v=o8NPllzkFhE)
 
 [Chris Lattner: Compilers, LLVM, Swift, TPU, and ML Accelerators](https://lexfridman.com/chris-lattner/)
